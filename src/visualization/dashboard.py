@@ -15,11 +15,27 @@ LEVEL_COLORS = {"faible": "#2e8b57", "modéré": "#e0a31f", "élevé": "#e07a1f"
 SEQ = ["#1f4e79", "#e07a1f", "#2e8b57", "#8e44ad", "#c0392b", "#16a085", "#7f8c8d", "#d35400"]
 
 
-def _layout(fig: go.Figure, title: str = "", height: int = 380) -> go.Figure:
+FONT = "Inter, 'Segoe UI', Arial, sans-serif"
+
+
+def _layout(fig: go.Figure, title: str = "", height: int = 340) -> go.Figure:
+    """Style commun : fond transparent, grille discrète, légende en haut à gauche, titre court en gras."""
     fig.update_layout(
-        title={"text": title, "x": 0.01, "font": {"size": 15}}, height=height, margin={"l": 10, "r": 10, "t": 50, "b": 10},
-        template="plotly_white", legend={"orientation": "h", "y": -0.2}, font={"family": "Inter, Arial, sans-serif"},
+        title={"text": f"<b>{title}</b>" if title else "", "x": 0.0, "xanchor": "left", "y": 0.97,
+               "font": {"size": 14, "color": "#1c2733"}},
+        height=height, margin={"l": 8, "r": 12, "t": 74 if title else 34, "b": 12},
+        template="plotly_white", colorway=SEQ, font={"family": FONT, "size": 12, "color": "#3b4a5a"},
+        legend={"orientation": "h", "yanchor": "bottom", "y": 1.0, "xanchor": "left", "x": 0, "title": None,
+                "font": {"size": 11}},
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+        hoverlabel={"bgcolor": "white", "font_size": 12, "bordercolor": "#d5dde6"},
     )
+    fig.update_xaxes(showgrid=False, linecolor="#d5dde6", tickcolor="#d5dde6", automargin=True)
+    fig.update_yaxes(gridcolor="#eef2f6", zeroline=False, automargin=True)
+    try:  # coins arrondis des barres (Plotly >= 6.1)
+        fig.update_layout(barcornerradius=4)
+    except ValueError:
+        pass
     return fig
 
 

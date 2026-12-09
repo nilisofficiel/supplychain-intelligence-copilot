@@ -105,7 +105,7 @@ def propose_kpi(question: str, df: pd.DataFrame, settings: Settings | None = Non
                                                                                                  "actual_delivery_date"],
             relevance="Un fournisseur imprévisible complique la planification même si son retard moyen est modéré.",
             limits="≥ 3 observations ; dépend de la distribution (retards ponctuels très longs).")
-    elif re.search(r"graves?|severe|importants?|longs?|plus de \w+ jours", t):
+    elif re.search(r"graves?|gravit\w*|severe|importants?|longs?|plus de \w+ jours", t):
         m = re.search(r"plus de (\d+|une|deux|trois|cinq|sept|dix|quinze) jours?", t)
         words = {"une": 1, "deux": 2, "trois": 3, "cinq": 5, "sept": 7, "dix": 10, "quinze": 15}
         days = int(words.get(m.group(1), m.group(1))) if m else 7

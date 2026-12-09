@@ -12,4 +12,5 @@ ignore = ["E501", "B905", "UP017", "E741"]
 
 [tool.coverage.run]
 source = ["src"]
-omit = ["src/data/synthetic.py"]
+# la couche UI (views, ui, theme) est vérifiée par tests/test_app_smoke.py (AppTest, nécessite Streamlit)
+omit = ["src/data/synthetic.py", "src/views/*", "src/ui.py", "src/theme.py"]

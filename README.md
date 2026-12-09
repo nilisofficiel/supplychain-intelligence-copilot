@@ -20,15 +20,25 @@ streamlit run app.py
 
 Tests : `pip install -r requirements-dev.txt && pytest --cov=src` · Lint : `ruff check src tests app.py`.
 
+## Parcours utilisateur
+
+| Page | À quoi elle sert |
+| --- | --- |
+| 🏠 **Accueil** | L'essentiel en un coup d'œil, un champ « que voulez-vous savoir ? », les 3 étapes pour démarrer. |
+| 📊 **Tableaux de bord** | **Choisir** un modèle (Vue d'ensemble, Livraisons & retards, Risque fournisseurs, Commandes à traiter) ou une page blanche ; **personnaliser** (ajouter / déplacer / redimensionner / supprimer des blocs, changer leurs KPI, regroupements, graphiques, périodes) ; **enregistrer** ; **demander une analyse à l'IA** puis l'**épingler** ; voir les **KPI recommandés par l'IA** pour ces données. |
+| 💬 **Assistant IA** | Conversation avec suite (« ajoute le retard moyen », « seulement ce trimestre »). |
+| 🏭 **Fournisseurs** / 📦 **Commandes** | Scores de risque expliqués, priorités de relance, fiches détaillées. |
+| 🚨 **Anomalies & causes**, ✅ **Actions**, 📑 **Rapports** | Signaux, simulation « et si… », suivi des recommandations, exports PDF / Excel / CSV. |
+| 📥 **Données**, ❓ **Aide & méthode** | Import contrôlé et qualité ; catalogue de KPI, règles, analyses rejouables. |
+
 ## Scénario de démo (5 min)
 
-1. **Données** : jeu synthétique préchargé (1 038 lignes, 25 fournisseurs) ou import CSV/Excel → rapport de qualité, corrections tracées.
-2. **Vue d'ensemble** : OTD, retards, commandes ouvertes, fournisseurs à risque.
-3. **AI Copilot** : « Analyse les retards par fournisseur », « Quels fournisseurs ont le plus fort risque ? »,
-   « Compare le taux de retard de ce trimestre avec le trimestre précédent » puis « plus de cinq commandes ».
-4. **Dashboard Builder** : choisir KPI / dimension / période, sauvegarder, rejouer.
-5. **Fournisseurs / Commandes** : Supplier Risk Score expliqué (facteurs, confiance), Order Risk Score priorisé.
-6. **Anomalies & causes**, **Actions & alertes** (suivi avec historique), **Rapports** (PDF / Excel / CSV).
+1. **Accueil** : lire « À retenir », puis cliquer sur une question d'exemple.
+2. **Tableaux de bord** : taper « Quels fournisseurs ont le plus de retards ce trimestre ? » → **Épingler**.
+3. Ouvrir **💡 KPI recommandés par l'IA** → **Ajouter** « Commandes à risque élevé/critique » ; essayer un nouvel indicateur proposé (validation humaine).
+4. Activer **✏️ Personnaliser** : déplacer un bloc, changer un graphique, ajouter « KPI par fournisseur, catégorie… » ; **Enregistrer** sous un nom.
+5. **Fournisseurs** puis **Commandes** : score expliqué (facteurs, confiance), priorités de relance.
+6. **Rapports** : générer la revue et la télécharger.
 
 Scénarios injectés dans les données : dégradation progressive (AlpesMétal), brutale (ElectroSud), amélioration (NanoFab),
 fournisseur à 2 commandes seulement (Startup Photonix → « données insuffisantes »), doublon exact, date incohérente.
@@ -55,13 +65,16 @@ fournisseur à 2 commandes seulement (Startup Photonix → « données insuffisa
 ## Structure
 
 ```text
-app.py                  interface Streamlit (10 pages)
+app.py                  point d'entrée : barre latérale (navigation, filtres, paramètres) + routeur
+src/views/              une page = un module (accueil, tableaux de bord, assistant, fournisseurs, commandes…)
+src/dashboards.py       modèle de tableau de bord personnalisable (blocs, modèles prêts à l'emploi, sauvegarde)
+src/ui.py, src/theme.py composants d'affichage et feuille de style
 src/data/               chargement, validation, normalisation, profilage, données synthétiques
 src/analytics/          KPI, scoring fournisseurs/commandes, anomalies, causes, simulation
-src/ai/                 plan d'analyse, parseur, dashboard builder, copilote, recommandations, LLM
+src/ai/                 plan d'analyse, parseur, copilote, recommandation de KPI, nouveaux KPI (gabarits sûrs), LLM
 src/reporting/          PDF / Excel / CSV
-src/storage.py          SQLite isolé par session (historique, dashboards, actions)
-tests/                  pytest (moteurs, IA, stockage, sécurité, smoke UI)
+src/storage.py          SQLite isolé par session (historique, tableaux de bord, actions)
+tests/                  pytest (moteurs, IA, stockage, sécurité, tableaux de bord, smoke UI via AppTest)
 ```
 
 ## Limites connues (POC)
