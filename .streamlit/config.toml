@@ -2,14 +2,13 @@
 headless = true
 maxUploadSize = 10
 enableXsrfProtection = true
-fileWatcherType = "none"
 
 [browser]
 gatherUsageStats = false
 
 [theme]
-primaryColor = "#1f4e79"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f1f5f9"
-textColor = "#1c2733"
+primaryColor = "#E25303"
+backgroundColor = "#FAF7F4"
+secondaryBackgroundColor = "#F3EEE8"
+textColor = "#1B2432"
 font = "sans serif"

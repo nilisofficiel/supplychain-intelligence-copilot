@@ -7,12 +7,12 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 PALETTE = {
-    "primary": "#1f4e79", "accent": "#e07a1f", "good": "#2e8b57", "warn": "#e0a31f", "bad": "#c0392b",
+    "primary": "#1B2D4A", "accent": "#E25303", "good": "#2e8b57", "warn": "#e0a31f", "bad": "#c0392b",
     "grey": "#8d99a6", "light": "#dfe6ee",
 }
 LEVEL_COLORS = {"faible": "#2e8b57", "modéré": "#e0a31f", "élevé": "#e07a1f", "critique": "#c0392b",
                 "indéterminé": "#8d99a6"}
-SEQ = ["#1f4e79", "#e07a1f", "#2e8b57", "#8e44ad", "#c0392b", "#16a085", "#7f8c8d", "#d35400"]
+SEQ = ["#1B2D4A", "#E25303", "#2e8b57", "#8e44ad", "#c0392b", "#16a085", "#7f8c8d", "#d35400"]
 
 
 FONT = "Inter, 'Segoe UI', Arial, sans-serif"
