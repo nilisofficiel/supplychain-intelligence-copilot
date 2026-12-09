@@ -1,0 +1,26 @@
+supplier_id,supplier_name,country,category
+S001,Optique Lumière SAS,France,Optique
+S002,PhotonTech GmbH,Allemagne,Optique
+S003,Laser Parts Ltd,Royaume-Uni,Composants laser
+S004,Verre & Précision,France,Optique
+S005,MécaUsinage Rhône,France,Mécanique
+S006,AlpesMétal,France,Mécanique
+S007,Nordic Components AB,Suède,Électronique
+S008,ElectroSud,Espagne,Électronique
+S009,Taiwan Optics Co,Taïwan,Optique
+S010,Cryo Systems Inc,États-Unis,Composants laser
+S011,Fibre Pro,France,Fibres
+S012,Lyon Câblage,France,Électronique
+S013,Swiss Motion AG,Suisse,Mécanique
+S014,Poly Plast,Italie,Consommables
+S015,EmballagePlus,France,Consommables
+S016,Micro Moteurs SA,France,Mécanique
+S017,Sensor Valley,Pays-Bas,Électronique
+S018,Coatings Expert,France,Traitements optiques
+S019,QuartzLab,Allemagne,Optique
+S020,Visserie Express,France,Consommables
+S021,NanoFab Corp,Japon,Composants laser
+S022,Isère Usinage,France,Mécanique
+S023,AeroFibre,France,Fibres
+S024,Cobalt Supplies,Belgique,Consommables
+S025,Startup Photonix,France,Optique

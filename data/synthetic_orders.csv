@@ -1,0 +1,1039 @@
+order_id,line_id,supplier_id,supplier_name,country,category,order_date,promised_date,confirmation_date,actual_delivery_date,qty_ordered,qty_received,unit_price,status,criticality,delay_reason,delay_attribution,blocked,reminders_count
+PO-24322,1,S011,Fibre Pro,France,Fibres,2025-06-09,2025-06-20,2025-06-13,2025-06-21,64.0,64.0,26.92,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24407,1,S011,Fibre Pro,France,Fibres,2025-06-10,2025-07-08,2025-06-15,,25.0,,43.73,cancelled,C,,,False,0
+PO-24018,1,S024,Cobalt Supplies,Belgique,Consommables,2025-06-11,2025-08-08,2025-06-15,2025-08-05,20.0,20.0,6.67,closed,A,,,False,0
+PO-24018,2,S024,Cobalt Supplies,Belgique,Consommables,2025-06-11,2025-08-08,2025-06-15,2025-08-07,5.0,5.0,17.54,closed,A,,,False,0
+PO-24018,3,S024,Cobalt Supplies,Belgique,Consommables,2025-06-11,2025-08-08,2025-06-15,2025-08-05,26.0,26.0,22.7,closed,A,,,False,0
+PO-24178,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-06-11,2025-07-27,2025-06-12,2025-07-24,86.0,86.0,57.41,closed,C,,,False,0
+PO-24185,1,S004,Verre & Précision,France,Optique,2025-06-11,2025-07-18,2025-06-11,2025-07-18,33.0,33.0,60.28,closed,A,,,False,0
+PO-24166,1,S018,Coatings Expert,France,Traitements optiques,2025-06-12,2025-07-11,2025-06-14,,13.0,,26.9,cancelled,C,,,False,0
+PO-24276,1,S015,EmballagePlus,France,Consommables,2025-06-12,2025-07-14,2025-06-13,2025-07-13,54.0,54.0,145.81,closed,C,,,False,0
+PO-24221,1,S015,EmballagePlus,France,Consommables,2025-06-13,2025-07-11,2025-06-15,2025-07-08,23.0,23.0,7.33,closed,B,,,False,0
+PO-24221,2,S015,EmballagePlus,France,Consommables,2025-06-13,2025-07-11,2025-06-15,2025-07-09,18.0,18.0,34.26,closed,B,,,False,0
+PO-24221,3,S015,EmballagePlus,France,Consommables,2025-06-13,2025-07-11,2025-06-15,2025-07-08,51.0,51.0,10.16,closed,B,,,False,0
+PO-24110,1,S005,MécaUsinage Rhône,France,Mécanique,2025-06-14,2025-06-29,2025-06-19,2025-06-29,4.0,4.0,59.37,closed,C,,,False,0
+PO-24110,2,S005,MécaUsinage Rhône,France,Mécanique,2025-06-14,2025-06-29,2025-06-19,2025-06-28,16.0,16.0,35.92,closed,C,,,False,0
+PO-24264,1,S008,ElectroSud,Espagne,Électronique,2025-06-15,2025-07-07,2025-06-17,2025-07-07,31.0,31.0,22.19,closed,C,,,False,0
+PO-24462,1,S023,AeroFibre,France,Fibres,2025-06-16,2025-07-15,2025-06-20,2025-07-17,104.0,104.0,16.52,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24462,2,S023,AeroFibre,France,Fibres,2025-06-16,2025-07-15,2025-06-20,2025-07-17,36.0,36.0,36.29,closed,C,Retard transport,Fournisseur,False,0
+PO-24259,1,S006,AlpesMétal,France,Mécanique,2025-06-17,2025-07-02,2025-06-19,2025-07-02,32.0,32.0,34.91,closed,B,,,False,0
+PO-24577,1,S006,AlpesMétal,France,Mécanique,2025-06-19,2025-07-24,2025-06-22,2025-07-23,11.0,11.0,6.43,closed,A,,,False,0
+PO-24244,1,S005,MécaUsinage Rhône,France,Mécanique,2025-06-20,2025-07-23,2025-06-25,2025-08-12,6.0,6.0,11.45,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24091,1,S014,Poly Plast,Italie,Consommables,2025-06-21,2025-07-29,2025-06-26,2025-07-29,20.0,20.0,23.58,closed,C,,,False,0
+PO-24091,2,S014,Poly Plast,Italie,Consommables,2025-06-21,2025-07-29,2025-06-26,2025-07-26,33.0,33.0,72.62,closed,C,,,False,0
+PO-24091,3,S014,Poly Plast,Italie,Consommables,2025-06-21,2025-07-29,2025-06-26,2025-07-26,10.0,10.0,111.4,closed,C,,,False,0
+PO-24466,1,S024,Cobalt Supplies,Belgique,Consommables,2025-06-24,2025-08-09,2025-06-26,2025-08-10,14.0,14.0,65.45,closed,B,Non renseigné,Fournisseur,False,0
+PO-24131,1,S012,Lyon Câblage,France,Électronique,2025-06-25,2025-07-14,2025-06-25,2025-07-12,6.0,6.0,35.66,closed,C,,,False,0
+PO-24131,2,S012,Lyon Câblage,France,Électronique,2025-06-25,2025-07-14,2025-06-25,2025-07-14,44.0,44.0,190.32,closed,C,,,False,0
+PO-24245,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-06-25,2025-08-04,2025-06-28,2025-08-04,10.0,7.0,18.23,closed,C,,,False,0
+PO-24245,2,S009,Taiwan Optics Co,Taïwan,Optique,2025-06-25,2025-08-04,2025-06-28,2025-08-11,82.0,82.0,35.28,closed,C,Non renseigné,Fournisseur,False,0
+PO-24319,1,S008,ElectroSud,Espagne,Électronique,2025-06-25,2025-08-13,2025-06-26,2025-08-12,13.0,13.0,19.4,closed,C,,,False,0
+PO-24105,1,S014,Poly Plast,Italie,Consommables,2025-06-26,2025-08-01,2025-06-27,2025-08-01,4.0,4.0,48.5,closed,C,,,False,0
+PO-24122,1,S011,Fibre Pro,France,Fibres,2025-06-26,2025-07-22,2025-06-30,2025-07-22,28.0,28.0,63.75,closed,C,,,False,0
+PO-24188,1,S020,Visserie Express,France,Consommables,2025-06-27,2025-07-24,2025-07-01,2025-07-22,10.0,10.0,46.28,closed,A,,,False,0
+PO-24188,2,S020,Visserie Express,France,Consommables,2025-06-27,2025-07-24,2025-07-01,2025-07-22,12.0,12.0,31.78,closed,A,,,False,0
+PO-24390,1,S011,Fibre Pro,France,Fibres,2025-06-27,2025-07-31,2025-06-30,2025-07-31,17.0,17.0,12.26,closed,C,,,False,0
+PO-24390,2,S011,Fibre Pro,France,Fibres,2025-06-27,2025-07-31,2025-06-30,,23.0,,52.9,cancelled,C,,,False,0
+PO-24390,3,S011,Fibre Pro,France,Fibres,2025-06-27,2025-07-31,2025-06-30,2025-07-30,37.0,37.0,29.57,closed,C,,,False,0
+PO-24408,1,S001,Optique Lumière SAS,France,Optique,2025-06-27,2025-08-01,2025-06-30,2025-07-31,84.0,51.0,149.89,closed,C,,,False,0
+PO-24408,2,S001,Optique Lumière SAS,France,Optique,2025-06-27,2025-08-01,2025-06-30,2025-07-31,40.0,40.0,32.83,closed,C,,,False,0
+PO-24408,3,S001,Optique Lumière SAS,France,Optique,2025-06-27,2025-08-01,2025-06-30,2025-08-01,14.0,14.0,37.24,closed,C,,,False,0
+PO-24200,1,S020,Visserie Express,France,Consommables,2025-06-28,2025-07-18,2025-07-02,2025-07-15,46.0,46.0,26.49,closed,A,,,False,0
+PO-24367,1,S008,ElectroSud,Espagne,Électronique,2025-06-29,2025-08-21,2025-07-04,2025-08-21,175.0,175.0,32.0,closed,C,,,False,0
+PO-24367,2,S008,ElectroSud,Espagne,Électronique,2025-06-29,2025-08-21,2025-07-04,2025-08-21,89.0,89.0,19.82,closed,C,,,False,0
+PO-24367,3,S008,ElectroSud,Espagne,Électronique,2025-06-29,2025-08-21,2025-07-04,2025-08-18,17.0,17.0,14.48,closed,C,,,False,0
+PO-24442,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-06-29,2025-08-03,2025-07-01,2025-08-15,2.0,2.0,40.15,closed,C,Retard transport,Fournisseur,False,0
+PO-24442,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-06-29,2025-08-03,2025-07-01,2025-07-31,18.0,18.0,12.05,closed,C,,,False,0
+PO-24442,3,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-06-29,2025-08-03,2025-07-01,2025-07-31,40.0,40.0,25.41,closed,C,,,False,0
+PO-24021,1,S014,Poly Plast,Italie,Consommables,2025-06-30,2025-07-28,2025-06-30,2025-07-25,17.0,13.0,62.98,closed,B,,,False,0
+PO-24021,1,S014,Poly Plast,Italie,Consommables,2025-06-30,2025-07-28,2025-06-30,2025-07-25,17.0,13.0,62.98,closed,B,,,False,0
+PO-24021,2,S014,Poly Plast,Italie,Consommables,2025-06-30,2025-07-28,2025-06-30,2025-08-01,4.0,4.0,69.59,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24021,3,S014,Poly Plast,Italie,Consommables,2025-06-30,2025-07-28,2025-06-30,2025-08-14,35.0,35.0,95.25,closed,B,Retard transport,Fournisseur,False,0
+PO-24081,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-06-30,2025-07-26,2025-07-01,2025-07-24,17.0,17.0,44.77,closed,A,,,False,0
+PO-24222,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-06-30,2025-08-11,2025-07-05,2025-08-14,2.0,2.0,17.02,closed,C,Capacité de production,Fournisseur,False,0
+PO-24222,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-06-30,2025-08-11,2025-07-05,2025-08-11,77.0,77.0,18.44,closed,C,,,False,0
+PO-24112,1,S022,Isère Usinage,France,Mécanique,2025-07-01,2025-07-27,2025-07-05,2025-07-27,38.0,38.0,17.74,closed,A,,,False,0
+PO-24112,2,S022,Isère Usinage,France,Mécanique,2025-07-01,2025-07-27,2025-07-05,2025-08-09,13.0,13.0,75.21,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24112,3,S022,Isère Usinage,France,Mécanique,2025-07-01,2025-07-27,2025-07-05,2025-07-24,7.0,7.0,20.77,closed,A,,,False,0
+PO-24120,1,S006,AlpesMétal,France,Mécanique,2025-07-01,2025-07-16,2025-07-06,2025-07-14,78.0,78.0,325.69,closed,A,,,False,0
+PO-24296,1,S007,Nordic Components AB,Suède,Électronique,2025-07-01,2025-07-29,2025-07-03,2025-07-30,25.0,25.0,43.87,closed,B,Retard transport,Fournisseur,False,0
+PO-24356,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-02,2025-08-10,2025-07-04,2025-08-15,28.0,39.0,112.29,closed,A,Capacité de production,Fournisseur,False,0
+PO-24593,1,S002,PhotonTech GmbH,Allemagne,Optique,2025-07-03,2025-08-17,2025-07-07,2025-08-17,97.0,64.0,46.53,closed,C,,,False,0
+PO-24593,2,S002,PhotonTech GmbH,Allemagne,Optique,2025-07-03,2025-08-17,2025-07-07,2025-08-16,76.0,76.0,28.61,closed,C,,,False,0
+PO-24597,1,S023,AeroFibre,France,Fibres,2025-07-03,2025-07-27,2025-07-04,2025-07-27,8.0,8.0,32.83,closed,B,,,False,0
+PO-24512,1,S021,NanoFab Corp,Japon,Composants laser,2025-07-04,2025-08-19,2025-07-08,2025-08-23,8.0,8.0,61.18,closed,B,Capacité de production,Fournisseur,False,0
+PO-24512,2,S021,NanoFab Corp,Japon,Composants laser,2025-07-04,2025-08-19,2025-07-08,2025-08-22,70.0,70.0,19.65,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24512,3,S021,NanoFab Corp,Japon,Composants laser,2025-07-04,2025-08-19,2025-07-08,2025-08-21,14.0,14.0,7.63,closed,B,Retard transport,Fournisseur,False,0
+PO-24561,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-07-04,2025-08-05,2025-07-09,2025-08-04,49.0,49.0,17.7,closed,B,,,False,0
+PO-24561,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-07-04,2025-08-05,2025-07-09,2025-08-03,8.0,8.0,11.91,closed,B,,,False,0
+PO-24125,1,S011,Fibre Pro,France,Fibres,2025-07-05,2025-08-02,2025-07-05,2025-07-30,71.0,71.0,35.82,closed,C,,,False,0
+PO-24639,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-06,2025-08-03,2025-07-07,2025-08-07,30.0,30.0,92.41,closed,C,Retard transport,Transporteur,False,0
+PO-24639,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-06,2025-08-03,2025-07-07,2025-08-14,31.0,31.0,13.31,closed,C,Retard transport,Fournisseur,False,0
+PO-24239,1,S012,Lyon Câblage,France,Électronique,2025-07-07,2025-07-26,2025-07-07,,13.0,,38.29,cancelled,A,,,False,0
+PO-24239,2,S012,Lyon Câblage,France,Électronique,2025-07-07,2025-07-26,2025-07-07,2025-07-26,21.0,21.0,29.13,closed,A,,,False,0
+PO-24239,3,S012,Lyon Câblage,France,Électronique,2025-07-07,2025-07-26,2025-07-07,2025-07-25,17.0,17.0,22.02,closed,A,,,False,0
+PO-24267,1,S024,Cobalt Supplies,Belgique,Consommables,2025-07-07,2025-08-18,2025-07-12,2025-08-19,9.0,9.0,52.03,closed,B,Non renseigné,Fournisseur,False,0
+PO-24267,2,S024,Cobalt Supplies,Belgique,Consommables,2025-07-07,2025-08-18,2025-07-12,2025-08-16,12.0,12.0,19.09,closed,B,,,False,0
+PO-24267,3,S024,Cobalt Supplies,Belgique,Consommables,2025-07-07,2025-08-18,2025-07-12,2025-08-17,54.0,54.0,12.11,closed,B,,,False,0
+PO-24302,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-07,2025-08-12,2025-07-07,2025-08-27,19.0,19.0,53.89,closed,B,Capacité de production,Fournisseur,False,0
+PO-24331,1,S011,Fibre Pro,France,Fibres,2025-07-07,2025-07-19,2025-07-11,2025-07-16,76.0,76.0,31.0,closed,C,,,False,0
+PO-24312,1,S006,AlpesMétal,France,Mécanique,2025-07-08,2025-08-05,2025-07-12,2025-08-05,42.0,42.0,15.06,closed,B,,,False,0
+PO-24317,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-08,2025-08-24,2025-07-11,2025-09-05,20.0,20.0,32.99,closed,B,Non renseigné,Fournisseur,False,0
+PO-24522,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-07-09,2025-08-25,2025-07-10,2025-08-24,5.0,5.0,8.64,closed,C,,,False,0
+PO-24461,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-10,2025-08-18,2025-07-11,2025-08-17,14.0,14.0,27.29,closed,A,,,False,0
+PO-24461,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-10,2025-08-18,2025-07-11,2025-08-17,23.0,23.0,43.7,closed,A,,,False,0
+PO-24461,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-07-10,2025-08-18,2025-07-11,2025-08-26,20.0,20.0,53.39,closed,A,Non renseigné,Fournisseur,False,0
+PO-24045,1,S016,Micro Moteurs SA,France,Mécanique,2025-07-11,2025-08-04,2025-07-12,2025-08-02,23.0,23.0,139.5,closed,C,,,False,0
+PO-24611,1,S018,Coatings Expert,France,Traitements optiques,2025-07-12,2025-08-03,2025-07-13,2025-08-13,14.0,14.0,23.76,closed,B,Capacité de production,Fournisseur,False,0
+PO-24183,1,S020,Visserie Express,France,Consommables,2025-07-13,2025-07-24,2025-07-14,2025-07-22,70.0,64.0,22.8,closed,A,,,False,0
+PO-24283,1,S008,ElectroSud,Espagne,Électronique,2025-07-13,2025-08-18,2025-07-17,2025-08-17,16.0,16.0,33.79,closed,C,,,False,0
+PO-24283,2,S008,ElectroSud,Espagne,Électronique,2025-07-13,2025-08-18,2025-07-17,2025-08-18,13.0,13.0,21.02,closed,C,,,False,0
+PO-24543,1,S024,Cobalt Supplies,Belgique,Consommables,2025-07-13,2025-08-18,2025-07-16,2025-08-15,10.0,10.0,35.33,closed,A,,,False,0
+PO-24556,1,S008,ElectroSud,Espagne,Électronique,2025-07-13,2025-08-23,2025-07-17,2025-08-22,36.0,36.0,19.27,closed,C,,,False,0
+PO-24355,1,S008,ElectroSud,Espagne,Électronique,2025-07-14,2025-08-21,2025-07-16,2025-08-18,10.0,10.0,61.83,closed,C,,,False,0
+PO-24403,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-07-15,2025-08-14,2025-07-20,2025-08-13,11.0,11.0,30.7,closed,C,,,False,0
+PO-24033,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-07-18,2025-08-21,2025-07-22,2025-09-06,42.0,42.0,60.97,closed,C,Capacité de production,Fournisseur,False,0
+PO-24589,1,S021,NanoFab Corp,Japon,Composants laser,2025-07-18,2025-08-16,2025-07-19,2025-08-15,72.0,36.0,44.2,closed,B,,,False,0
+PO-24437,1,S001,Optique Lumière SAS,France,Optique,2025-07-19,2025-08-05,2025-07-22,2025-08-04,19.0,19.0,4.27,closed,B,,,False,0
+PO-24437,2,S001,Optique Lumière SAS,France,Optique,2025-07-19,2025-08-05,2025-07-22,2025-08-05,16.0,16.0,14.44,closed,B,,,False,0
+PO-24576,1,S007,Nordic Components AB,Suède,Électronique,2025-07-19,2025-08-26,2025-07-21,2025-08-25,18.0,18.0,8.61,closed,B,,,False,0
+PO-24016,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-07-24,2025-08-24,2025-07-24,2025-08-22,7.0,7.0,19.36,closed,C,,,False,0
+PO-24016,2,S013,Swiss Motion AG,Suisse,Mécanique,2025-07-24,2025-08-24,2025-07-24,2025-08-23,33.0,33.0,35.08,closed,C,,,False,0
+PO-24275,1,S015,EmballagePlus,France,Consommables,2025-07-24,2025-08-14,2025-07-27,2025-08-14,28.0,28.0,30.97,closed,C,,,False,0
+PO-24330,1,S011,Fibre Pro,France,Fibres,2025-07-24,2025-08-30,2025-07-24,2025-08-29,296.0,296.0,47.37,closed,C,,,False,0
+PO-24169,1,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-09-13,2025-07-28,2025-09-25,21.0,21.0,79.59,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24169,2,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-09-13,2025-07-28,,65.0,,29.25,cancelled,A,,,False,0
+PO-24169,3,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-09-13,2025-07-28,2025-09-26,28.0,28.0,25.24,closed,A,Retard transport,Transporteur,False,0
+PO-24444,1,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-08-30,2025-07-26,2025-09-07,13.0,13.0,31.75,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24444,2,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-08-30,2025-07-26,2025-08-27,16.0,16.0,64.83,closed,B,,,False,0
+PO-24444,3,S008,ElectroSud,Espagne,Électronique,2025-07-26,2025-08-30,2025-07-26,2025-08-30,83.0,83.0,55.06,closed,B,,,False,0
+PO-24005,1,S019,QuartzLab,Allemagne,Optique,2025-07-27,2025-09-03,2025-07-27,2025-08-31,17.0,17.0,64.86,closed,B,,,False,0
+PO-24005,2,S019,QuartzLab,Allemagne,Optique,2025-07-27,2025-09-03,2025-07-27,2025-09-01,26.0,26.0,21.68,closed,B,,,False,0
+PO-24514,1,S021,NanoFab Corp,Japon,Composants laser,2025-07-27,2025-09-09,2025-07-31,2025-09-18,25.0,25.0,60.37,closed,C,Non renseigné,Fournisseur,False,0
+PO-24257,1,S006,AlpesMétal,France,Mécanique,2025-07-29,2025-08-28,2025-08-03,2025-08-28,5.0,5.0,20.66,closed,C,,,False,0
+PO-24385,1,S014,Poly Plast,Italie,Consommables,2025-07-29,2025-09-05,2025-07-29,2025-09-04,13.0,13.0,25.2,closed,A,,,False,0
+PO-24415,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-07-29,2025-09-18,2025-07-29,2025-09-18,43.0,43.0,50.69,closed,C,,,False,0
+PO-24432,1,S024,Cobalt Supplies,Belgique,Consommables,2025-07-30,2025-09-03,2025-08-04,2025-09-04,15.0,15.0,15.29,closed,C,Capacité de production,Fournisseur,False,0
+PO-24324,1,S011,Fibre Pro,France,Fibres,2025-08-02,2025-08-26,2025-08-02,2025-08-26,12.0,12.0,9.19,closed,B,,,False,0
+PO-24324,2,S011,Fibre Pro,France,Fibres,2025-08-02,2025-08-26,2025-08-02,2025-08-23,142.0,142.0,14.53,closed,B,,,False,0
+PO-24324,3,S011,Fibre Pro,France,Fibres,2025-08-02,2025-08-26,2025-08-02,2025-08-24,43.0,43.0,29.11,closed,B,,,False,0
+PO-24076,1,S008,ElectroSud,Espagne,Électronique,2025-08-03,2025-09-07,2025-08-08,2025-09-12,124.0,106.0,44.3,closed,A,Retard transport,Transporteur,False,0
+PO-24118,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-08-03,2025-09-26,2025-08-08,2025-09-26,47.0,47.0,32.85,closed,B,,,False,0
+PO-24288,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-08-03,2025-09-19,2025-08-08,2025-09-17,41.0,41.0,13.75,closed,B,,,False,0
+PO-24344,1,S019,QuartzLab,Allemagne,Optique,2025-08-04,2025-09-03,2025-08-07,2025-09-01,23.0,23.0,136.36,closed,C,,,False,0
+PO-24344,2,S019,QuartzLab,Allemagne,Optique,2025-08-04,2025-09-03,2025-08-07,2025-09-02,25.0,25.0,23.24,closed,C,,,False,0
+PO-24019,1,S021,NanoFab Corp,Japon,Composants laser,2025-08-05,2025-09-12,2025-08-10,2025-09-12,56.0,29.0,24.17,closed,B,,,False,0
+PO-24540,1,S008,ElectroSud,Espagne,Électronique,2025-08-05,2025-09-22,2025-08-06,2025-09-22,4.0,4.0,21.34,closed,A,,,False,0
+PO-24552,1,S020,Visserie Express,France,Consommables,2025-08-06,2025-08-26,2025-08-07,2025-08-24,14.0,14.0,55.07,closed,C,,,False,0
+PO-24622,1,S011,Fibre Pro,France,Fibres,2025-08-06,2025-08-28,2025-08-08,2025-08-27,13.0,13.0,26.51,closed,B,,,False,0
+PO-24622,2,S011,Fibre Pro,France,Fibres,2025-08-06,2025-08-28,2025-08-08,2025-08-25,14.0,14.0,49.18,closed,B,,,False,0
+PO-24274,1,S022,Isère Usinage,France,Mécanique,2025-08-07,2025-09-13,2025-08-09,2025-09-10,59.0,59.0,32.62,closed,B,,,False,0
+PO-24066,1,S011,Fibre Pro,France,Fibres,2025-08-08,2025-08-27,2025-08-08,2025-08-27,23.0,23.0,117.14,closed,C,,,False,0
+PO-24066,2,S011,Fibre Pro,France,Fibres,2025-08-08,2025-08-27,2025-08-08,2025-08-25,45.0,45.0,50.19,closed,C,,,False,0
+PO-24364,1,S012,Lyon Câblage,France,Électronique,2025-08-08,2025-08-30,2025-08-09,2025-08-30,39.0,39.0,74.71,closed,B,,,False,0
+PO-24539,1,S018,Coatings Expert,France,Traitements optiques,2025-08-08,2025-09-12,2025-08-08,2025-09-23,70.0,70.0,19.45,closed,C,Non renseigné,Fournisseur,False,0
+PO-24539,2,S018,Coatings Expert,France,Traitements optiques,2025-08-08,2025-09-12,2025-08-08,2025-09-09,40.0,40.0,77.31,closed,C,,,False,0
+PO-24539,3,S018,Coatings Expert,France,Traitements optiques,2025-08-08,2025-09-12,2025-08-08,2025-09-18,12.0,12.0,18.35,closed,C,Non renseigné,Fournisseur,False,0
+PO-24127,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-08-11,2025-09-15,2025-08-15,2025-09-12,90.0,90.0,54.97,closed,B,,,False,0
+PO-24127,2,S013,Swiss Motion AG,Suisse,Mécanique,2025-08-11,2025-09-15,2025-08-15,2025-09-14,13.0,13.0,16.77,closed,B,,,False,0
+PO-24550,1,S024,Cobalt Supplies,Belgique,Consommables,2025-08-13,2025-09-21,2025-08-16,2025-09-20,20.0,20.0,16.88,closed,B,,,False,0
+PO-24550,2,S024,Cobalt Supplies,Belgique,Consommables,2025-08-13,2025-09-21,2025-08-16,2025-09-24,21.0,21.0,12.0,closed,B,Retard transport,Transporteur,False,0
+PO-24573,1,S018,Coatings Expert,France,Traitements optiques,2025-08-13,2025-09-04,2025-08-13,2025-09-03,24.0,24.0,36.8,closed,A,,,False,0
+PO-24573,2,S018,Coatings Expert,France,Traitements optiques,2025-08-13,2025-09-04,2025-08-13,2025-09-06,64.0,64.0,55.85,closed,A,Retard transport,Fournisseur,False,0
+PO-24410,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-08-15,2025-09-17,2025-08-18,2025-09-15,17.0,17.0,12.64,closed,C,,,False,0
+PO-24410,2,S009,Taiwan Optics Co,Taïwan,Optique,2025-08-15,2025-09-17,2025-08-18,2025-09-17,39.0,39.0,16.96,closed,C,,,False,0
+PO-24046,1,S006,AlpesMétal,France,Mécanique,2025-08-16,2025-09-14,2025-08-18,2025-09-13,4.0,4.0,30.02,closed,C,,,False,0
+PO-24352,1,S021,NanoFab Corp,Japon,Composants laser,2025-08-16,2025-10-10,2025-08-21,2025-10-23,60.0,60.0,27.44,closed,B,Capacité de production,Fournisseur,False,0
+PO-24352,2,S021,NanoFab Corp,Japon,Composants laser,2025-08-16,2025-10-10,2025-08-21,2025-10-14,44.0,44.0,126.37,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24352,3,S021,NanoFab Corp,Japon,Composants laser,2025-08-16,2025-10-10,2025-08-21,2025-10-18,28.0,28.0,130.91,closed,B,Retard transport,Fournisseur,False,0
+PO-24022,1,S011,Fibre Pro,France,Fibres,2025-08-17,2025-09-19,2025-08-17,2025-09-19,11.0,11.0,43.23,closed,B,,,False,0
+PO-24121,1,S016,Micro Moteurs SA,France,Mécanique,2025-08-18,2025-09-14,2025-08-18,2025-09-13,18.0,18.0,28.84,closed,B,,,False,0
+PO-24121,2,S016,Micro Moteurs SA,France,Mécanique,2025-08-18,2025-09-14,2025-08-18,2025-09-14,6.0,6.0,6.81,closed,B,,,False,0
+PO-24121,3,S016,Micro Moteurs SA,France,Mécanique,2025-08-18,2025-09-14,2025-08-18,2025-09-15,3.0,3.0,15.93,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24357,1,S008,ElectroSud,Espagne,Électronique,2025-08-19,2025-10-09,2025-08-23,2025-10-13,20.0,20.0,58.18,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24636,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-08-19,2025-09-23,2025-08-21,2025-09-20,14.0,14.0,22.67,closed,B,,,False,0
+PO-24420,1,S014,Poly Plast,Italie,Consommables,2025-08-20,2025-10-04,2025-08-20,2025-10-02,119.0,119.0,47.04,closed,C,,,False,0
+PO-24135,1,S012,Lyon Câblage,France,Électronique,2025-08-22,2025-09-25,2025-08-25,2025-10-04,16.0,8.0,84.1,closed,B,Capacité de production,Fournisseur,False,0
+PO-24191,1,S016,Micro Moteurs SA,France,Mécanique,2025-08-23,2025-09-14,2025-08-23,2025-09-15,38.0,38.0,25.17,closed,B,Capacité de production,Fournisseur,False,0
+PO-24191,2,S016,Micro Moteurs SA,France,Mécanique,2025-08-23,2025-09-14,2025-08-23,2025-09-12,9.0,9.0,74.71,closed,B,,,False,0
+PO-24426,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-08-23,2025-10-03,2025-08-24,2025-10-03,149.0,149.0,65.39,closed,B,,,False,0
+PO-24555,1,S006,AlpesMétal,France,Mécanique,2025-08-23,2025-09-18,2025-08-26,2025-09-15,16.0,16.0,25.63,closed,A,,,False,0
+PO-24555,2,S006,AlpesMétal,France,Mécanique,2025-08-23,2025-09-18,2025-08-26,2025-09-15,473.0,473.0,19.49,closed,A,,,False,0
+PO-24227,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-08-24,2025-10-03,2025-08-28,2025-10-06,16.0,16.0,26.85,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24068,1,S008,ElectroSud,Espagne,Électronique,2025-08-25,2025-10-04,2025-08-26,2025-10-03,25.0,25.0,130.98,closed,B,,,False,0
+PO-24068,2,S008,ElectroSud,Espagne,Électronique,2025-08-25,2025-10-04,2025-08-26,2025-10-05,39.0,39.0,24.35,closed,B,Non renseigné,Fournisseur,False,0
+PO-24272,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-08-27,2025-10-19,2025-08-30,2025-10-16,9.0,9.0,294.43,closed,C,,,False,0
+PO-24559,1,S019,QuartzLab,Allemagne,Optique,2025-08-27,2025-09-27,2025-08-31,2025-09-26,37.0,37.0,20.72,closed,B,,,False,0
+PO-24605,1,S019,QuartzLab,Allemagne,Optique,2025-08-30,2025-10-07,2025-09-03,2025-10-06,17.0,17.0,31.38,closed,C,,,False,0
+PO-24605,2,S019,QuartzLab,Allemagne,Optique,2025-08-30,2025-10-07,2025-09-03,2025-10-06,20.0,20.0,22.76,closed,C,,,False,0
+PO-24335,1,S019,QuartzLab,Allemagne,Optique,2025-09-01,2025-10-20,2025-09-06,2025-10-18,35.0,35.0,52.87,closed,C,,,False,0
+PO-24149,1,S011,Fibre Pro,France,Fibres,2025-09-02,2025-09-25,2025-09-05,2025-09-23,4.0,4.0,150.57,closed,C,,,False,0
+PO-24149,2,S011,Fibre Pro,France,Fibres,2025-09-02,2025-09-25,2025-09-05,2025-09-22,42.0,42.0,40.28,closed,C,,,False,0
+PO-24085,1,S015,EmballagePlus,France,Consommables,2025-09-04,2025-10-04,2025-09-06,2025-10-09,19.0,19.0,15.75,closed,C,Retard transport,Transporteur,False,0
+PO-24089,1,S018,Coatings Expert,France,Traitements optiques,2025-09-08,2025-09-22,2025-09-12,2025-09-25,34.0,24.0,38.21,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24640,1,S008,ElectroSud,Espagne,Électronique,2025-09-09,2025-10-14,2025-09-14,2025-10-11,20.0,20.0,64.78,closed,A,,,False,0
+PO-24495,1,S020,Visserie Express,France,Consommables,2025-09-10,2025-10-02,2025-09-11,2025-09-30,59.0,59.0,21.94,closed,B,,,False,0
+PO-24015,1,S007,Nordic Components AB,Suède,Électronique,2025-09-11,2025-10-19,2025-09-15,2025-10-18,79.0,79.0,60.38,closed,C,,,False,0
+PO-24031,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-09-12,2025-10-21,2025-09-14,2025-10-19,10.0,10.0,38.55,closed,C,,,False,0
+PO-24348,1,S024,Cobalt Supplies,Belgique,Consommables,2025-09-13,2025-10-11,2025-09-18,2025-10-08,14.0,14.0,26.48,closed,C,,,False,0
+PO-24608,1,S021,NanoFab Corp,Japon,Composants laser,2025-09-13,2025-10-19,2025-09-18,2025-10-20,20.0,20.0,30.11,closed,C,Retard transport,Transporteur,False,0
+PO-24011,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-09-14,2025-10-19,2025-09-19,2025-10-17,34.0,34.0,86.89,closed,B,,,False,0
+PO-24011,2,S013,Swiss Motion AG,Suisse,Mécanique,2025-09-14,2025-10-19,2025-09-19,2025-10-19,224.0,224.0,21.68,closed,B,,,False,0
+PO-24029,1,S018,Coatings Expert,France,Traitements optiques,2025-09-14,2025-10-14,2025-09-19,2025-10-12,36.0,36.0,51.69,closed,B,,,False,0
+PO-24069,1,S008,ElectroSud,Espagne,Électronique,2025-09-15,2025-10-13,2025-09-20,2025-10-11,7.0,7.0,24.76,closed,C,,,False,0
+PO-24069,2,S008,ElectroSud,Espagne,Électronique,2025-09-15,2025-10-13,2025-09-20,2025-10-12,16.0,16.0,24.76,closed,C,,,False,0
+PO-24069,3,S008,ElectroSud,Espagne,Électronique,2025-09-15,2025-10-13,2025-09-20,2025-10-13,5.0,5.0,18.0,closed,C,,,False,0
+PO-24369,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-09-15,2025-10-04,2025-09-20,2025-10-03,25.0,25.0,65.14,closed,C,,,False,0
+PO-24369,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-09-15,2025-10-04,2025-09-20,2025-10-08,26.0,26.0,130.52,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24369,3,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-09-15,2025-10-04,2025-09-20,2025-10-04,16.0,16.0,29.63,closed,C,,,False,0
+PO-24255,1,S020,Visserie Express,France,Consommables,2025-09-17,2025-10-05,2025-09-19,2025-10-02,15.0,15.0,33.89,closed,B,,,False,0
+PO-24606,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-09-17,2025-10-17,2025-09-18,2025-10-14,24.0,24.0,24.32,closed,B,,,False,0
+PO-24606,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-09-17,2025-10-17,2025-09-18,2025-10-19,42.0,37.0,66.46,closed,B,Retard transport,Fournisseur,False,0
+PO-24537,1,S008,ElectroSud,Espagne,Électronique,2025-09-18,2025-11-11,2025-09-21,2025-11-10,6.0,6.0,99.11,closed,B,,,False,0
+PO-24141,1,S016,Micro Moteurs SA,France,Mécanique,2025-09-19,2025-10-22,2025-09-24,2025-10-27,23.0,16.0,6.9,closed,C,Retard transport,Fournisseur,False,0
+PO-24569,1,S006,AlpesMétal,France,Mécanique,2025-09-19,2025-10-01,2025-09-19,,27.0,,78.06,cancelled,C,,,False,0
+PO-24569,2,S006,AlpesMétal,France,Mécanique,2025-09-19,2025-10-01,2025-09-19,2025-09-30,24.0,24.0,23.91,closed,C,,,False,0
+PO-24569,3,S006,AlpesMétal,France,Mécanique,2025-09-19,2025-10-01,2025-09-19,2025-10-01,47.0,47.0,64.65,closed,C,,,False,0
+PO-24396,1,S020,Visserie Express,France,Consommables,2025-09-20,2025-11-03,2025-09-23,2025-11-02,22.0,17.0,18.63,closed,C,,,False,0
+PO-24061,1,S006,AlpesMétal,France,Mécanique,2025-09-25,2025-10-29,2025-09-28,2025-10-27,15.0,15.0,48.82,closed,B,,,False,0
+PO-24314,1,S023,AeroFibre,France,Fibres,2025-09-25,2025-10-29,2025-09-25,2025-10-27,149.0,149.0,36.88,closed,C,,,False,0
+PO-24314,2,S023,AeroFibre,France,Fibres,2025-09-25,2025-10-29,2025-09-25,2025-11-02,40.0,40.0,28.74,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24472,1,S011,Fibre Pro,France,Fibres,2025-09-25,2025-10-20,2025-09-26,2025-10-19,35.0,35.0,37.23,closed,C,,,False,0
+PO-24424,1,S008,ElectroSud,Espagne,Électronique,2025-09-26,2025-11-06,2025-09-27,2025-11-08,8.0,8.0,24.83,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24424,2,S008,ElectroSud,Espagne,Électronique,2025-09-26,2025-11-06,2025-09-27,2025-11-09,17.0,17.0,17.44,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24090,1,S020,Visserie Express,France,Consommables,2025-09-27,2025-11-01,2025-09-29,2025-10-31,34.0,34.0,27.96,closed,B,,,False,0
+PO-24090,2,S020,Visserie Express,France,Consommables,2025-09-27,2025-11-01,2025-09-29,2025-10-29,42.0,42.0,67.79,closed,B,,,False,0
+PO-24180,1,S022,Isère Usinage,France,Mécanique,2025-09-27,2025-11-03,2025-10-02,2025-10-31,11.0,11.0,28.9,closed,C,,,False,0
+PO-24180,2,S022,Isère Usinage,France,Mécanique,2025-09-27,2025-11-03,2025-10-02,2025-11-02,32.0,32.0,30.57,closed,C,,,False,0
+PO-24180,3,S022,Isère Usinage,France,Mécanique,2025-09-27,2025-11-03,2025-10-02,2025-11-01,22.0,22.0,16.98,closed,C,,,False,0
+PO-24411,1,S005,MécaUsinage Rhône,France,Mécanique,2025-09-28,2025-10-09,2025-10-01,2025-10-18,19.0,12.0,23.72,closed,B,Capacité de production,Fournisseur,False,0
+PO-24629,1,S006,AlpesMétal,France,Mécanique,2025-09-28,2025-10-11,2025-10-02,2025-10-16,64.0,64.0,29.31,closed,C,Non renseigné,Fournisseur,False,0
+PO-24629,2,S006,AlpesMétal,France,Mécanique,2025-09-28,2025-10-11,2025-10-02,2025-10-14,559.0,559.0,33.56,closed,C,Non renseigné,Fournisseur,False,0
+PO-24629,3,S006,AlpesMétal,France,Mécanique,2025-09-28,2025-10-11,2025-10-02,2025-10-12,11.0,11.0,37.72,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24300,1,S018,Coatings Expert,France,Traitements optiques,2025-09-29,2025-10-18,2025-10-02,2025-10-19,9.0,9.0,19.87,closed,B,Capacité de production,Fournisseur,False,0
+PO-24632,1,S022,Isère Usinage,France,Mécanique,2025-09-29,2025-10-16,2025-09-30,2025-10-23,66.0,66.0,81.74,closed,C,Retard transport,Fournisseur,False,0
+PO-24632,2,S022,Isère Usinage,France,Mécanique,2025-09-29,2025-10-16,2025-09-30,2025-10-14,29.0,29.0,50.37,closed,C,,,False,0
+PO-24632,3,S022,Isère Usinage,France,Mécanique,2025-09-29,2025-10-16,2025-09-30,2025-10-16,37.0,37.0,15.3,closed,C,,,False,0
+PO-24215,1,S004,Verre & Précision,France,Optique,2025-09-30,2025-11-09,2025-10-01,2025-11-06,45.0,45.0,19.11,closed,B,,,False,0
+PO-24215,2,S004,Verre & Précision,France,Optique,2025-09-30,2025-11-09,2025-10-01,2025-11-07,9.0,9.0,41.03,closed,B,,,False,0
+PO-24215,3,S004,Verre & Précision,France,Optique,2025-09-30,2025-11-09,2025-10-01,2025-11-09,4.0,4.0,11.5,closed,B,,,False,0
+PO-24446,1,S020,Visserie Express,France,Consommables,2025-10-01,2025-10-27,2025-10-01,2025-10-27,64.0,64.0,29.77,closed,B,,,False,0
+PO-24210,1,S006,AlpesMétal,France,Mécanique,2025-10-03,2025-10-18,2025-10-08,2025-10-20,57.0,34.0,59.18,closed,B,Non renseigné,Fournisseur,False,0
+PO-24210,2,S006,AlpesMétal,France,Mécanique,2025-10-03,2025-10-18,2025-10-08,2025-10-16,43.0,43.0,11.36,closed,B,,,False,0
+PO-24210,3,S006,AlpesMétal,France,Mécanique,2025-10-03,2025-10-18,2025-10-08,2025-10-15,187.0,187.0,14.6,closed,B,,,False,0
+PO-24224,1,S012,Lyon Câblage,France,Électronique,2025-10-03,2025-10-26,2025-10-03,2025-10-26,21.0,21.0,10.96,closed,C,,,False,0
+PO-24532,1,S008,ElectroSud,Espagne,Électronique,2025-10-03,2025-11-11,2025-10-03,2025-11-10,75.0,75.0,118.27,closed,B,,,False,0
+PO-24139,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-10-05,2025-11-04,2025-10-09,2025-11-04,3.0,3.0,37.34,closed,C,,,False,0
+PO-24139,2,S013,Swiss Motion AG,Suisse,Mécanique,2025-10-05,2025-11-04,2025-10-09,2025-11-05,40.0,40.0,251.02,closed,C,Capacité de production,Fournisseur,False,0
+PO-24332,1,S020,Visserie Express,France,Consommables,2025-10-07,2025-11-02,2025-10-12,2025-11-02,14.0,14.0,61.96,closed,A,,,False,0
+PO-24158,1,S011,Fibre Pro,France,Fibres,2025-10-08,2025-10-27,2025-10-10,2025-10-24,6.0,8.0,23.62,closed,B,,,False,0
+PO-24158,2,S011,Fibre Pro,France,Fibres,2025-10-08,2025-10-27,2025-10-10,2025-10-26,49.0,49.0,104.46,closed,B,,,False,0
+PO-24251,1,S021,NanoFab Corp,Japon,Composants laser,2025-10-08,2025-11-09,2025-10-08,2025-11-08,100.0,100.0,4.34,closed,B,,,False,0
+PO-24468,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-10-08,2025-11-03,2025-10-12,2025-11-02,8.0,8.0,22.59,closed,B,,,False,0
+PO-24042,1,S014,Poly Plast,Italie,Consommables,2025-10-09,2025-11-09,2025-10-13,2025-11-09,27.0,27.0,69.73,closed,C,,,False,0
+PO-24109,1,S005,MécaUsinage Rhône,France,Mécanique,2025-10-09,2025-11-08,2025-10-09,2025-11-05,12.0,12.0,28.94,closed,B,,,False,0
+PO-24109,2,S005,MécaUsinage Rhône,France,Mécanique,2025-10-09,2025-11-08,2025-10-09,2025-11-05,101.0,101.0,75.13,closed,B,,,False,0
+PO-24431,1,S006,AlpesMétal,France,Mécanique,2025-10-09,2025-11-02,2025-10-13,2025-11-04,10.0,10.0,55.73,closed,C,Retard transport,Transporteur,False,0
+PO-24431,2,S006,AlpesMétal,France,Mécanique,2025-10-09,2025-11-02,2025-10-13,2025-11-01,61.0,61.0,25.26,closed,C,,,False,0
+PO-24431,3,S006,AlpesMétal,France,Mécanique,2025-10-09,2025-11-02,2025-10-13,2025-11-03,26.0,26.0,144.06,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24203,1,S020,Visserie Express,France,Consommables,2025-10-11,2025-11-12,2025-10-15,2025-11-13,28.0,28.0,88.47,closed,B,Retard transport,Transporteur,False,0
+PO-24203,2,S020,Visserie Express,France,Consommables,2025-10-11,2025-11-12,2025-10-15,2025-11-09,160.0,160.0,62.43,closed,B,,,False,0
+PO-24560,1,S019,QuartzLab,Allemagne,Optique,2025-10-11,2025-11-13,2025-10-12,2025-11-10,20.0,20.0,60.29,closed,B,,,False,0
+PO-24258,1,S019,QuartzLab,Allemagne,Optique,2025-10-14,2025-11-25,2025-10-15,2025-11-25,12.0,12.0,59.02,closed,C,,,False,0
+PO-24596,1,S016,Micro Moteurs SA,France,Mécanique,2025-10-14,2025-10-31,2025-10-19,2025-10-29,27.0,27.0,90.21,closed,B,,,False,0
+PO-24517,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-10-15,2025-11-28,2025-10-20,2025-11-25,14.0,9.0,11.29,closed,B,,,False,0
+PO-24591,1,S005,MécaUsinage Rhône,France,Mécanique,2025-10-16,2025-11-01,2025-10-17,2025-10-30,33.0,17.0,30.65,closed,A,,,False,0
+PO-24591,2,S005,MécaUsinage Rhône,France,Mécanique,2025-10-16,2025-11-01,2025-10-17,2025-11-12,68.0,95.0,3.6,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24008,1,S006,AlpesMétal,France,Mécanique,2025-10-17,2025-11-18,2025-10-20,2025-11-20,15.0,15.0,12.83,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24008,2,S006,AlpesMétal,France,Mécanique,2025-10-17,2025-11-18,2025-10-20,2025-11-24,36.0,36.0,29.22,closed,C,Capacité de production,Fournisseur,False,0
+PO-24094,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-10-17,2025-11-25,2025-10-22,2025-11-29,76.0,76.0,91.07,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24286,1,S014,Poly Plast,Italie,Consommables,2025-10-17,2025-11-24,2025-10-21,2025-11-24,4.0,4.0,27.45,closed,A,,,False,0
+PO-24452,1,S006,AlpesMétal,France,Mécanique,2025-10-17,2025-11-21,2025-10-18,2025-11-21,19.0,19.0,29.0,closed,C,,,False,0
+PO-24452,2,S006,AlpesMétal,France,Mécanique,2025-10-17,2025-11-21,2025-10-18,2025-11-20,20.0,20.0,25.99,closed,C,,,False,0
+PO-24003,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-18,2025-11-13,2025-10-18,2025-11-10,18.0,13.0,37.72,closed,B,,,False,0
+PO-24003,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-18,2025-11-13,2025-10-18,2025-11-19,7.0,7.0,13.37,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24366,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-10-18,2025-11-17,2025-10-20,2025-11-18,16.0,16.0,163.82,closed,A,Capacité de production,Fournisseur,False,0
+PO-24366,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-10-18,2025-11-17,2025-10-20,2025-11-22,89.0,89.0,27.98,closed,A,Retard de confirmation,Fournisseur,False,0
+PO-24117,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-10-19,2025-11-27,2025-10-23,,14.0,,194.67,cancelled,C,,,False,0
+PO-24345,1,S006,AlpesMétal,France,Mécanique,2025-10-20,2025-11-02,2025-10-21,2025-11-01,75.0,75.0,25.82,closed,C,,,False,0
+PO-24406,1,S006,AlpesMétal,France,Mécanique,2025-10-20,2025-11-14,2025-10-21,2025-11-15,31.0,31.0,34.31,closed,B,Non renseigné,Fournisseur,False,0
+PO-24406,2,S006,AlpesMétal,France,Mécanique,2025-10-20,2025-11-14,2025-10-21,2025-11-13,71.0,71.0,41.2,closed,B,,,False,0
+PO-24595,1,S021,NanoFab Corp,Japon,Composants laser,2025-10-20,2025-12-08,2025-10-22,2025-12-14,14.0,14.0,26.21,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24138,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-21,2025-11-17,2025-10-23,2025-11-14,24.0,20.0,22.35,closed,C,,,False,0
+PO-24138,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-21,2025-11-17,2025-10-23,2025-11-21,20.0,20.0,6.4,closed,C,Capacité de production,Fournisseur,False,0
+PO-24585,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-10-21,2025-12-10,2025-10-24,2025-12-13,20.0,20.0,14.6,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24186,1,S008,ElectroSud,Espagne,Électronique,2025-10-24,2025-12-07,2025-10-27,2025-12-06,24.0,34.0,46.08,closed,B,,,False,0
+PO-24384,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-10-24,2025-12-05,2025-10-27,2025-12-05,34.0,34.0,32.55,closed,B,,,False,0
+PO-24384,2,S009,Taiwan Optics Co,Taïwan,Optique,2025-10-24,2025-12-05,2025-10-27,2025-12-04,89.0,89.0,71.95,closed,B,,,False,0
+PO-24384,3,S009,Taiwan Optics Co,Taïwan,Optique,2025-10-24,2025-12-05,2025-10-27,2025-12-02,328.0,285.0,106.25,closed,B,,,False,0
+PO-24454,1,S006,AlpesMétal,France,Mécanique,2025-10-24,2025-11-17,2025-10-28,2025-11-16,23.0,23.0,54.96,closed,B,,,False,0
+PO-24454,2,S006,AlpesMétal,France,Mécanique,2025-10-24,2025-11-17,2025-10-28,2025-11-14,60.0,60.0,20.14,closed,B,,,False,0
+PO-24494,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-10-25,2025-11-22,2025-10-26,2025-11-22,18.0,18.0,64.75,closed,C,,,False,0
+PO-24162,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-26,2025-12-18,2025-10-26,2025-12-17,24.0,24.0,23.99,closed,C,,,False,0
+PO-24162,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-10-26,2025-12-18,2025-10-26,2025-12-19,47.0,47.0,17.03,closed,C,Capacité de production,Fournisseur,False,0
+PO-24469,1,S012,Lyon Câblage,France,Électronique,2025-10-26,2025-11-07,2025-10-28,2025-11-13,11.0,11.0,6.94,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24625,1,S004,Verre & Précision,France,Optique,2025-10-26,2025-11-25,2025-10-27,2025-11-25,7.0,5.0,15.46,closed,B,,,False,0
+PO-24119,1,S011,Fibre Pro,France,Fibres,2025-10-29,2025-11-22,2025-11-02,2025-11-22,6.0,6.0,52.05,closed,B,,,False,0
+PO-24119,2,S011,Fibre Pro,France,Fibres,2025-10-29,2025-11-22,2025-11-02,2025-11-21,47.0,47.0,24.11,closed,B,,,False,0
+PO-24119,3,S011,Fibre Pro,France,Fibres,2025-10-29,2025-11-22,2025-11-02,2025-11-19,62.0,62.0,56.15,closed,B,,,False,0
+PO-24404,1,S011,Fibre Pro,France,Fibres,2025-10-29,2025-11-17,2025-10-30,2025-11-15,6.0,6.0,20.12,closed,B,,,False,0
+PO-24493,1,S006,AlpesMétal,France,Mécanique,2025-10-29,2025-12-03,2025-10-29,2025-12-18,79.0,79.0,30.66,closed,C,Retard transport,Fournisseur,False,0
+PO-24529,1,S011,Fibre Pro,France,Fibres,2025-10-30,2025-12-08,2025-11-01,2025-12-06,21.0,21.0,58.91,closed,C,,,False,0
+PO-24012,1,S006,AlpesMétal,France,Mécanique,2025-10-31,2025-12-18,2025-11-01,2026-03-23,8.0,8.0,24.67,closed,C,Capacité de production,Fournisseur,False,0
+PO-24012,2,S006,AlpesMétal,France,Mécanique,2025-10-31,2025-12-18,2025-11-01,2025-12-19,21.0,21.0,11.02,closed,C,Capacité de production,Fournisseur,False,0
+PO-24601,1,S007,Nordic Components AB,Suède,Électronique,2025-10-31,2025-12-12,2025-11-04,2025-12-10,4.0,4.0,37.69,closed,C,,,False,0
+PO-24601,2,S007,Nordic Components AB,Suède,Électronique,2025-10-31,2025-12-12,2025-11-04,2025-12-11,12.0,12.0,16.51,closed,C,,,False,0
+PO-24070,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-01,2025-12-08,2025-11-05,2025-12-07,45.0,45.0,29.58,closed,B,,,False,0
+PO-24155,1,S020,Visserie Express,France,Consommables,2025-11-02,2025-12-07,2025-11-02,2025-12-05,106.0,106.0,17.23,closed,B,,,False,0
+PO-24268,1,S015,EmballagePlus,France,Consommables,2025-11-02,2025-11-28,2025-11-06,2025-11-25,38.0,38.0,30.51,closed,A,,,False,0
+PO-24370,1,S011,Fibre Pro,France,Fibres,2025-11-02,2025-11-25,2025-11-04,2025-11-22,5.0,5.0,102.37,closed,C,,,False,0
+PO-24633,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-02,2025-12-10,2025-11-05,2025-12-23,148.0,148.0,15.14,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24633,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-02,2025-12-10,2025-11-05,2025-12-09,48.0,48.0,25.29,closed,B,,,False,0
+PO-24633,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-02,2025-12-10,2025-11-05,2025-12-09,17.0,17.0,7.41,closed,B,,,False,0
+PO-24176,1,S006,AlpesMétal,France,Mécanique,2025-11-05,2025-11-12,2025-11-05,2025-11-26,42.0,42.0,36.27,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24026,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-11-06,2025-12-11,2025-11-06,,38.0,,21.16,cancelled,B,,,False,0
+PO-24057,1,S014,Poly Plast,Italie,Consommables,2025-11-06,2025-12-08,2025-11-08,2025-12-07,74.0,74.0,23.81,closed,C,,,False,0
+PO-24627,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-07,2025-12-17,2025-11-07,2025-12-14,40.0,34.0,92.76,closed,C,,,False,0
+PO-24627,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-11-07,2025-12-17,2025-11-07,2025-12-16,45.0,45.0,79.32,closed,C,,,False,0
+PO-24032,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-11-08,2025-12-23,2025-11-13,2025-12-23,181.0,181.0,12.92,closed,C,,,False,0
+PO-24032,2,S017,Sensor Valley,Pays-Bas,Électronique,2025-11-08,2025-12-23,2025-11-13,2025-12-22,5.0,5.0,11.88,closed,C,,,False,0
+PO-24223,1,S020,Visserie Express,France,Consommables,2025-11-08,2025-11-30,2025-11-10,2025-11-28,58.0,58.0,39.84,closed,B,,,False,0
+PO-24020,1,S006,AlpesMétal,France,Mécanique,2025-11-10,2025-12-02,2025-11-15,2025-11-30,30.0,30.0,79.15,closed,C,,,False,0
+PO-24164,1,S011,Fibre Pro,France,Fibres,2025-11-10,2025-11-20,2025-11-10,2025-11-17,56.0,56.0,61.31,closed,C,,,False,0
+PO-24637,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-11-10,2026-01-05,2025-11-12,2026-01-03,9.0,9.0,15.93,closed,C,,,False,0
+PO-24065,1,S022,Isère Usinage,France,Mécanique,2025-11-11,2025-12-09,2025-11-16,2025-12-07,26.0,26.0,36.17,closed,A,,,False,0
+PO-24455,1,S005,MécaUsinage Rhône,France,Mécanique,2025-11-12,2025-12-15,2025-11-13,2025-12-12,13.0,8.0,33.83,closed,C,,,False,0
+PO-24455,2,S005,MécaUsinage Rhône,France,Mécanique,2025-11-12,2025-12-15,2025-11-13,2025-12-16,18.0,18.0,50.69,closed,C,Capacité de production,Fournisseur,False,0
+PO-24535,1,S008,ElectroSud,Espagne,Électronique,2025-11-13,2025-12-23,2025-11-18,,5.0,,9.19,cancelled,C,,,False,0
+PO-24102,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-11-14,2025-12-14,2025-11-17,2025-12-13,13.0,13.0,14.21,closed,A,,,False,0
+PO-24271,1,S005,MécaUsinage Rhône,France,Mécanique,2025-11-15,2025-12-10,2025-11-17,2025-12-16,43.0,43.0,30.19,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24588,1,S023,AeroFibre,France,Fibres,2025-11-15,2025-12-05,2025-11-15,2025-12-06,9.0,9.0,18.19,closed,B,Capacité de production,Fournisseur,False,0
+PO-24441,1,S008,ElectroSud,Espagne,Électronique,2025-11-16,2025-12-20,2025-11-16,2025-12-18,4.0,3.0,11.28,closed,C,,,False,0
+PO-24441,2,S008,ElectroSud,Espagne,Électronique,2025-11-16,2025-12-20,2025-11-16,,21.0,,57.8,cancelled,C,,,False,0
+PO-24441,3,S008,ElectroSud,Espagne,Électronique,2025-11-16,2025-12-20,2025-11-16,2025-12-24,6.0,6.0,33.51,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24501,1,S008,ElectroSud,Espagne,Électronique,2025-11-17,2025-12-18,2025-11-18,2025-12-18,41.0,41.0,26.51,closed,B,,,False,0
+PO-24252,1,S018,Coatings Expert,France,Traitements optiques,2025-11-18,2025-11-30,2025-11-21,2025-12-11,88.0,55.0,35.16,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24379,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-11-19,2025-12-25,2025-11-19,2026-01-02,13.0,13.0,37.14,closed,A,Capacité de production,Fournisseur,False,0
+PO-24458,1,S023,AeroFibre,France,Fibres,2025-11-19,2025-12-22,2025-11-19,2025-12-21,6.0,6.0,11.64,closed,C,,,False,0
+PO-24515,1,S004,Verre & Précision,France,Optique,2025-11-19,2025-12-15,2025-11-22,2025-12-12,49.0,49.0,101.22,closed,C,,,False,0
+PO-24116,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-11-20,2025-12-31,2025-11-22,,119.0,,48.96,cancelled,A,,,False,0
+PO-24116,2,S013,Swiss Motion AG,Suisse,Mécanique,2025-11-20,2025-12-31,2025-11-22,,30.0,,17.93,cancelled,A,,,False,0
+PO-24488,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-11-21,2025-12-23,2025-11-26,2025-12-23,91.0,91.0,38.45,closed,A,,,False,0
+PO-24488,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2025-11-21,2025-12-23,2025-11-26,2025-12-21,29.0,29.0,52.4,closed,A,,,False,0
+PO-24157,1,S021,NanoFab Corp,Japon,Composants laser,2025-11-23,2026-01-21,2025-11-24,2026-01-21,9.0,9.0,7.26,closed,C,,,False,0
+PO-24371,1,S002,PhotonTech GmbH,Allemagne,Optique,2025-11-23,2026-01-08,2025-11-28,2026-01-08,18.0,18.0,32.89,closed,B,,,False,0
+PO-24371,2,S002,PhotonTech GmbH,Allemagne,Optique,2025-11-23,2026-01-08,2025-11-28,2026-01-06,52.0,52.0,33.75,closed,B,,,False,0
+PO-24092,1,S008,ElectroSud,Espagne,Électronique,2025-11-24,2026-01-06,2025-11-25,2026-01-03,12.0,12.0,20.79,closed,B,,,False,0
+PO-24638,1,S015,EmballagePlus,France,Consommables,2025-11-25,2025-12-28,2025-11-25,2025-12-26,94.0,94.0,20.7,closed,B,,,False,0
+PO-24638,2,S015,EmballagePlus,France,Consommables,2025-11-25,2025-12-28,2025-11-25,2025-12-26,19.0,19.0,22.06,closed,B,,,False,0
+PO-24425,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-11-28,2026-01-10,2025-11-29,2026-01-11,6.0,6.0,64.98,closed,C,Non renseigné,Fournisseur,False,0
+PO-24513,1,S006,AlpesMétal,France,Mécanique,2025-11-28,2025-12-13,2025-11-29,2025-12-11,5.0,5.0,55.06,closed,B,,,False,0
+PO-24320,1,S004,Verre & Précision,France,Optique,2025-12-01,2025-12-13,2025-12-03,2025-12-12,33.0,33.0,54.41,closed,B,,,False,0
+PO-24394,1,S018,Coatings Expert,France,Traitements optiques,2025-12-01,2025-12-28,2025-12-03,2026-02-16,16.0,16.0,11.37,closed,C,Retard transport,Fournisseur,False,0
+PO-24062,1,S020,Visserie Express,France,Consommables,2025-12-02,2025-12-27,2025-12-03,2025-12-27,11.0,11.0,16.65,closed,B,,,False,0
+PO-24194,1,S018,Coatings Expert,France,Traitements optiques,2025-12-02,2025-12-17,2025-12-04,2025-12-29,64.0,64.0,6.12,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24510,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-12-02,2026-01-04,2025-12-05,2026-01-03,27.0,27.0,28.16,closed,C,,,False,0
+PO-24134,1,S024,Cobalt Supplies,Belgique,Consommables,2025-12-03,2025-12-27,2025-12-04,2025-12-25,84.0,84.0,33.47,closed,C,,,False,0
+PO-24140,1,S018,Coatings Expert,France,Traitements optiques,2025-12-03,2025-12-08,2025-12-03,2025-12-05,12.0,12.0,34.26,closed,C,,,False,0
+PO-24279,1,S004,Verre & Précision,France,Optique,2025-12-04,2025-12-30,2025-12-08,2025-12-28,18.0,18.0,14.21,closed,B,,,False,0
+PO-24279,2,S004,Verre & Précision,France,Optique,2025-12-04,2025-12-30,2025-12-08,,3.0,,24.27,cancelled,B,,,False,0
+PO-24279,3,S004,Verre & Précision,France,Optique,2025-12-04,2025-12-30,2025-12-08,2025-12-27,22.0,22.0,30.45,closed,B,,,False,0
+PO-24339,1,S023,AeroFibre,France,Fibres,2025-12-04,2026-01-01,2025-12-08,2026-01-01,5.0,5.0,27.3,closed,A,,,False,0
+PO-24282,1,S006,AlpesMétal,France,Mécanique,2025-12-08,2025-12-22,2025-12-13,2025-12-21,25.0,25.0,25.06,closed,B,,,False,0
+PO-24282,2,S006,AlpesMétal,France,Mécanique,2025-12-08,2025-12-22,2025-12-13,2026-01-01,7.0,7.0,33.43,closed,B,Capacité de production,Fournisseur,False,0
+PO-24249,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-12-10,2026-01-20,2025-12-15,2026-01-23,40.0,40.0,20.05,closed,C,Non renseigné,Fournisseur,False,0
+PO-24249,2,S017,Sensor Valley,Pays-Bas,Électronique,2025-12-10,2026-01-20,2025-12-15,2026-01-20,4.0,4.0,80.97,closed,C,,,False,0
+PO-24211,1,S006,AlpesMétal,France,Mécanique,2025-12-11,2026-01-01,2025-12-16,2026-01-03,4.0,3.0,101.18,closed,C,Retard transport,Transporteur,False,0
+PO-24377,1,S024,Cobalt Supplies,Belgique,Consommables,2025-12-12,2026-01-16,2025-12-14,,319.0,,30.05,cancelled,B,,,False,0
+PO-24377,2,S024,Cobalt Supplies,Belgique,Consommables,2025-12-12,2026-01-16,2025-12-14,2026-01-13,19.0,19.0,7.95,closed,B,,,False,0
+PO-24377,3,S024,Cobalt Supplies,Belgique,Consommables,2025-12-12,2026-01-16,2025-12-14,2026-01-15,19.0,19.0,16.86,closed,B,,,False,0
+PO-24088,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-12-13,2026-01-03,2025-12-13,2026-01-08,20.0,20.0,29.07,closed,C,Capacité de production,Fournisseur,False,0
+PO-24106,1,S007,Nordic Components AB,Suède,Électronique,2025-12-13,2026-01-27,2025-12-14,2026-01-26,62.0,62.0,48.77,closed,C,,,False,0
+PO-24503,1,S019,QuartzLab,Allemagne,Optique,2025-12-13,2026-01-31,2025-12-17,2026-02-08,88.0,88.0,30.14,closed,A,Capacité de production,Fournisseur,False,0
+PO-24146,1,S006,AlpesMétal,France,Mécanique,2025-12-14,2026-01-08,2025-12-14,2026-01-05,15.0,15.0,23.42,closed,B,,,False,0
+PO-24416,1,S012,Lyon Câblage,France,Électronique,2025-12-14,2026-01-13,2025-12-16,2026-01-15,13.0,13.0,12.55,closed,C,Retard transport,Fournisseur,False,0
+PO-24115,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-12-15,2026-01-22,2025-12-20,2026-01-25,12.0,12.0,48.82,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24565,1,S006,AlpesMétal,France,Mécanique,2025-12-15,2026-01-08,2025-12-18,2026-01-10,74.0,74.0,42.49,closed,B,Capacité de production,Fournisseur,False,0
+PO-24565,2,S006,AlpesMétal,France,Mécanique,2025-12-15,2026-01-08,2025-12-18,2026-01-07,27.0,27.0,23.99,closed,B,,,False,0
+PO-24565,3,S006,AlpesMétal,France,Mécanique,2025-12-15,2026-01-08,2025-12-18,2026-01-08,23.0,18.0,22.12,closed,B,,,False,0
+PO-24635,1,S020,Visserie Express,France,Consommables,2025-12-15,2026-01-10,2025-12-17,2026-01-08,62.0,62.0,22.37,closed,B,,,False,0
+PO-24635,2,S020,Visserie Express,France,Consommables,2025-12-15,2026-01-10,2025-12-17,2026-01-10,5.0,5.0,75.03,closed,B,,,False,0
+PO-24635,3,S020,Visserie Express,France,Consommables,2025-12-15,2026-01-10,2025-12-17,2026-01-09,53.0,53.0,8.39,closed,B,,,False,0
+PO-24342,1,S023,AeroFibre,France,Fibres,2025-12-17,2026-01-14,2025-12-19,2026-01-14,34.0,34.0,80.94,closed,B,,,False,0
+PO-24350,1,S020,Visserie Express,France,Consommables,2025-12-17,2026-01-07,2025-12-21,2026-01-06,40.0,40.0,20.37,closed,A,,,False,0
+PO-24423,1,S008,ElectroSud,Espagne,Électronique,2025-12-17,2026-01-30,2025-12-20,2026-02-05,69.0,69.0,28.53,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24581,1,S011,Fibre Pro,France,Fibres,2025-12-17,2026-01-20,2025-12-19,2026-01-17,41.0,41.0,27.84,closed,C,,,False,0
+PO-24581,2,S011,Fibre Pro,France,Fibres,2025-12-17,2026-01-20,2025-12-19,2026-01-18,22.0,22.0,27.97,closed,C,,,False,0
+PO-24498,1,S007,Nordic Components AB,Suède,Électronique,2025-12-18,2026-02-05,2025-12-23,2026-02-07,17.0,17.0,54.9,closed,B,Capacité de production,Fournisseur,False,0
+PO-24498,2,S007,Nordic Components AB,Suède,Électronique,2025-12-18,2026-02-05,2025-12-23,2026-02-02,49.0,49.0,17.84,closed,B,,,False,0
+PO-24389,1,S014,Poly Plast,Italie,Consommables,2025-12-19,2026-01-22,2025-12-21,2026-01-20,26.0,26.0,54.74,closed,B,,,False,0
+PO-24417,1,S001,Optique Lumière SAS,France,Optique,2025-12-19,2026-01-07,2025-12-19,2026-01-05,20.0,20.0,18.01,closed,C,,,False,0
+PO-24417,2,S001,Optique Lumière SAS,France,Optique,2025-12-19,2026-01-07,2025-12-19,2026-01-05,13.0,13.0,24.03,closed,C,,,False,0
+PO-24417,3,S001,Optique Lumière SAS,France,Optique,2025-12-19,2026-01-07,2025-12-19,,11.0,,35.72,cancelled,C,,,False,0
+PO-24064,1,S004,Verre & Précision,France,Optique,2025-12-22,2026-01-27,2025-12-22,2026-01-29,23.0,23.0,28.29,closed,C,Capacité de production,Fournisseur,False,0
+PO-24113,1,S017,Sensor Valley,Pays-Bas,Électronique,2025-12-24,2026-02-01,2025-12-25,2026-02-01,12.0,12.0,17.44,closed,C,,,False,0
+PO-24150,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-12-24,2026-02-05,2025-12-26,2026-02-03,18.0,18.0,62.18,closed,C,,,False,0
+PO-24150,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-12-24,2026-02-05,2025-12-26,2026-02-02,5.0,5.0,30.37,closed,C,,,False,0
+PO-24150,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2025-12-24,2026-02-05,2025-12-26,2026-02-05,57.0,57.0,104.38,closed,C,,,False,0
+PO-24192,1,S023,AeroFibre,France,Fibres,2025-12-24,2026-01-20,2025-12-28,2026-01-20,14.0,7.0,15.93,closed,B,,,False,0
+PO-24398,1,S022,Isère Usinage,France,Mécanique,2025-12-24,2026-01-09,2025-12-24,2026-01-08,18.0,18.0,22.81,closed,C,,,False,0
+PO-24402,1,S018,Coatings Expert,France,Traitements optiques,2025-12-24,2026-01-20,2025-12-24,2026-01-18,47.0,47.0,32.71,closed,B,,,False,0
+PO-24402,2,S018,Coatings Expert,France,Traitements optiques,2025-12-24,2026-01-20,2025-12-24,2026-02-12,23.0,23.0,48.97,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24402,3,S018,Coatings Expert,France,Traitements optiques,2025-12-24,2026-01-20,2025-12-24,2026-01-19,98.0,98.0,24.95,closed,B,,,False,0
+PO-24254,1,S013,Swiss Motion AG,Suisse,Mécanique,2025-12-25,2026-02-03,2025-12-28,2026-02-04,28.0,28.0,15.7,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24477,1,S023,AeroFibre,France,Fibres,2025-12-26,2026-01-27,2025-12-28,2026-01-25,43.0,43.0,25.73,closed,B,,,False,0
+PO-24470,1,S014,Poly Plast,Italie,Consommables,2025-12-28,2026-02-12,2026-01-01,2026-02-20,42.0,42.0,60.13,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24470,2,S014,Poly Plast,Italie,Consommables,2025-12-28,2026-02-12,2026-01-01,2026-02-13,6.0,6.0,123.38,closed,C,Capacité de production,Fournisseur,False,0
+PO-24470,3,S014,Poly Plast,Italie,Consommables,2025-12-28,2026-02-12,2026-01-01,2026-02-10,20.0,20.0,5.73,closed,C,,,False,0
+PO-24074,1,S009,Taiwan Optics Co,Taïwan,Optique,2025-12-30,2026-02-04,2026-01-03,2026-02-04,21.0,21.0,9.51,closed,C,,,False,0
+PO-24030,1,S020,Visserie Express,France,Consommables,2026-01-01,2026-01-18,2026-01-03,2026-01-16,23.0,23.0,43.27,closed,C,,,False,0
+PO-24299,1,S001,Optique Lumière SAS,France,Optique,2026-01-01,2026-01-09,2026-01-05,2026-01-08,12.0,12.0,87.88,closed,C,,,False,0
+PO-24448,1,S015,EmballagePlus,France,Consommables,2026-01-06,2026-02-12,2026-01-06,2026-02-12,20.0,20.0,60.71,closed,B,,,False,0
+PO-24480,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-01-06,2026-02-09,2026-01-11,2026-02-08,14.0,14.0,32.69,closed,C,,,False,0
+PO-24308,1,S022,Isère Usinage,France,Mécanique,2026-01-07,2026-01-30,2026-01-08,2026-01-29,9.0,9.0,24.16,closed,B,,,False,0
+PO-24405,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-01-07,2026-02-03,2026-01-11,2026-02-04,15.0,15.0,76.74,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24168,1,S023,AeroFibre,France,Fibres,2026-01-08,2026-02-16,2026-01-08,2026-02-15,168.0,168.0,8.75,closed,A,,,False,0
+PO-24262,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-01-08,2026-02-12,2026-01-08,2026-02-11,19.0,14.0,20.89,closed,C,,,False,0
+PO-24262,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-01-08,2026-02-12,2026-01-08,2026-02-11,24.0,24.0,25.74,closed,C,,,False,0
+PO-24280,1,S007,Nordic Components AB,Suède,Électronique,2026-01-08,2026-02-21,2026-01-09,2026-02-20,6.0,6.0,138.1,closed,C,,,False,0
+PO-24292,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-01-08,2026-02-11,2026-01-12,2026-02-12,5.0,5.0,57.96,closed,B,Capacité de production,Fournisseur,False,0
+PO-24292,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-01-08,2026-02-11,2026-01-12,2026-02-10,98.0,98.0,43.97,closed,B,,,False,0
+PO-24551,1,S005,MécaUsinage Rhône,France,Mécanique,2026-01-08,2026-01-24,2026-01-09,2026-01-25,24.0,24.0,76.64,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24551,2,S005,MécaUsinage Rhône,France,Mécanique,2026-01-08,2026-01-24,2026-01-09,2026-01-22,26.0,26.0,29.86,closed,A,,,False,0
+PO-24096,1,S006,AlpesMétal,France,Mécanique,2026-01-09,2026-01-15,2026-01-09,2026-01-19,36.0,36.0,78.44,closed,C,Capacité de production,Fournisseur,False,0
+PO-24096,2,S006,AlpesMétal,France,Mécanique,2026-01-09,2026-01-15,2026-01-09,2026-01-12,65.0,65.0,33.34,closed,C,,,False,0
+PO-24096,3,S006,AlpesMétal,France,Mécanique,2026-01-09,2026-01-15,2026-01-09,2026-01-14,47.0,47.0,10.04,closed,C,,,False,0
+PO-24270,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-01-09,2026-02-16,2026-01-14,2026-02-25,115.0,115.0,40.13,closed,B,Capacité de production,Fournisseur,False,0
+PO-24225,1,S014,Poly Plast,Italie,Consommables,2026-01-12,2026-02-25,2026-01-14,2026-03-05,12.0,12.0,11.21,closed,A,Capacité de production,Fournisseur,False,0
+PO-24395,1,S007,Nordic Components AB,Suède,Électronique,2026-01-13,2026-02-22,2026-01-15,,27.0,,15.3,cancelled,A,,,False,0
+PO-24563,1,S001,Optique Lumière SAS,France,Optique,2026-01-13,2026-02-21,2026-01-13,2026-02-18,6.0,6.0,18.14,closed,C,,,False,0
+PO-24563,2,S001,Optique Lumière SAS,France,Optique,2026-01-13,2026-02-21,2026-01-13,2026-02-19,13.0,13.0,26.72,closed,C,,,False,0
+PO-24563,3,S001,Optique Lumière SAS,France,Optique,2026-01-13,2026-02-21,2026-01-13,2026-02-18,24.0,24.0,36.75,closed,C,,,False,0
+PO-24053,1,S023,AeroFibre,France,Fibres,2026-01-14,2026-02-08,2026-01-14,2026-02-05,8.0,8.0,18.15,closed,A,,,False,0
+PO-24053,2,S023,AeroFibre,France,Fibres,2026-01-14,2026-02-08,2026-01-14,2026-02-06,9.0,9.0,50.58,closed,A,,,False,0
+PO-24053,3,S023,AeroFibre,France,Fibres,2026-01-14,2026-02-08,2026-01-14,2026-02-06,14.0,14.0,28.99,closed,A,,,False,0
+PO-24099,1,S011,Fibre Pro,France,Fibres,2026-01-14,2026-02-09,2026-01-18,2026-02-07,8.0,8.0,22.32,closed,B,,,False,0
+PO-24153,1,S008,ElectroSud,Espagne,Électronique,2026-01-14,2026-03-06,2026-01-17,2026-03-03,22.0,22.0,39.01,closed,B,,,False,0
+PO-24023,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-01-16,2026-03-05,2026-01-16,2026-03-04,35.0,35.0,23.91,closed,B,,,False,0
+PO-24010,1,S012,Lyon Câblage,France,Électronique,2026-01-18,2026-02-01,2026-01-19,2026-01-29,25.0,25.0,22.48,closed,C,,,False,0
+PO-24010,2,S012,Lyon Câblage,France,Électronique,2026-01-18,2026-02-01,2026-01-19,2026-01-30,20.0,20.0,40.21,closed,C,,,False,0
+PO-24128,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-01-18,2026-03-15,2026-01-21,2026-03-14,4.0,4.0,14.85,closed,C,,,False,0
+PO-24294,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-01-18,2026-03-01,2026-01-18,2026-03-01,6.0,6.0,73.06,closed,B,,,False,0
+PO-24294,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-01-18,2026-03-01,2026-01-18,2026-03-02,76.0,76.0,18.73,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24294,3,S009,Taiwan Optics Co,Taïwan,Optique,2026-01-18,2026-03-01,2026-01-18,2026-03-05,32.0,32.0,22.29,closed,B,Non renseigné,Fournisseur,False,0
+PO-24007,1,S023,AeroFibre,France,Fibres,2026-01-19,2026-02-28,2026-01-21,2026-02-27,452.0,452.0,46.13,closed,A,,,False,0
+PO-24007,2,S023,AeroFibre,France,Fibres,2026-01-19,2026-02-28,2026-01-21,2026-02-26,21.0,21.0,77.69,closed,A,,,False,0
+PO-24163,1,S016,Micro Moteurs SA,France,Mécanique,2026-01-19,2026-02-13,2026-01-19,2026-02-13,72.0,67.0,12.7,closed,C,,,False,0
+PO-24457,1,S022,Isère Usinage,France,Mécanique,2026-01-22,2026-02-12,2026-01-22,2026-02-12,142.0,142.0,13.07,closed,B,,,False,0
+PO-24212,1,S018,Coatings Expert,France,Traitements optiques,2026-01-23,2026-02-12,2026-01-25,2026-02-09,4.0,4.0,65.98,closed,B,,,False,0
+PO-24617,1,S019,QuartzLab,Allemagne,Optique,2026-01-23,2026-02-26,2026-01-24,2026-02-25,8.0,8.0,75.38,closed,B,,,False,0
+PO-24278,1,S011,Fibre Pro,France,Fibres,2026-01-24,2026-02-23,2026-01-26,2026-02-22,37.0,37.0,25.06,closed,B,,,False,0
+PO-24278,2,S011,Fibre Pro,France,Fibres,2026-01-24,2026-02-23,2026-01-26,2026-02-20,10.0,10.0,20.76,closed,B,,,False,0
+PO-24430,1,S023,AeroFibre,France,Fibres,2026-01-24,2026-02-18,2026-01-26,,15.0,,17.25,cancelled,B,,,False,0
+PO-24290,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-01-25,2026-03-05,2026-01-26,2026-03-03,11.0,11.0,49.42,closed,A,,,False,0
+PO-24133,1,S008,ElectroSud,Espagne,Électronique,2026-01-26,2026-03-13,2026-01-27,2026-03-10,20.0,14.0,7.56,closed,B,,,False,0
+PO-24285,1,S006,AlpesMétal,France,Mécanique,2026-01-27,2026-03-02,2026-02-01,2026-03-01,37.0,25.0,38.47,closed,B,,,False,0
+PO-24612,1,S008,ElectroSud,Espagne,Électronique,2026-01-27,2026-03-09,2026-01-29,2026-03-13,17.0,17.0,13.36,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24612,2,S008,ElectroSud,Espagne,Électronique,2026-01-27,2026-03-09,2026-01-29,2026-03-19,54.0,54.0,21.7,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24486,1,S011,Fibre Pro,France,Fibres,2026-01-28,2026-02-13,2026-01-30,2026-02-12,35.0,35.0,8.48,closed,C,,,False,0
+PO-24486,2,S011,Fibre Pro,France,Fibres,2026-01-28,2026-02-13,2026-01-30,2026-02-10,26.0,26.0,15.91,closed,C,,,False,0
+PO-24564,1,S020,Visserie Express,France,Consommables,2026-01-28,2026-02-22,2026-02-01,2026-02-24,5.0,5.0,57.67,closed,B,Retard transport,Transporteur,False,0
+PO-24253,1,S022,Isère Usinage,France,Mécanique,2026-01-30,2026-02-26,2026-02-01,2026-03-01,34.0,25.0,4.94,closed,C,Retard transport,Transporteur,False,0
+PO-24616,1,S014,Poly Plast,Italie,Consommables,2026-01-31,2026-03-16,2026-01-31,2026-03-16,12.0,12.0,50.89,closed,C,,,False,0
+PO-24616,2,S014,Poly Plast,Italie,Consommables,2026-01-31,2026-03-16,2026-01-31,2026-03-24,8.0,8.0,26.68,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24616,3,S014,Poly Plast,Italie,Consommables,2026-01-31,2026-03-16,2026-01-31,2026-03-16,14.0,14.0,36.85,closed,C,,,False,0
+PO-24546,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-02-01,2026-03-09,2026-02-05,2026-03-12,18.0,18.0,15.58,closed,C,Capacité de production,Fournisseur,False,0
+PO-24247,1,S016,Micro Moteurs SA,France,Mécanique,2026-02-02,2026-02-24,2026-02-03,2026-02-21,60.0,60.0,81.26,closed,B,,,False,0
+PO-24247,2,S016,Micro Moteurs SA,France,Mécanique,2026-02-02,2026-02-24,2026-02-03,2026-02-24,22.0,22.0,99.87,closed,B,,,False,0
+PO-24247,3,S016,Micro Moteurs SA,France,Mécanique,2026-02-02,2026-02-24,2026-02-03,2026-02-24,646.0,539.0,12.76,closed,B,,,False,0
+PO-24123,1,S024,Cobalt Supplies,Belgique,Consommables,2026-02-03,2026-03-21,2026-02-07,2026-03-20,19.0,19.0,21.98,closed,C,,,False,0
+PO-24490,1,S001,Optique Lumière SAS,France,Optique,2026-02-04,2026-03-04,2026-02-06,2026-03-05,17.0,17.0,28.68,closed,C,Capacité de production,Fournisseur,False,0
+PO-24620,1,S014,Poly Plast,Italie,Consommables,2026-02-06,2026-04-07,2026-02-10,2026-04-19,33.0,33.0,57.87,closed,B,Capacité de production,Fournisseur,False,0
+PO-24620,2,S014,Poly Plast,Italie,Consommables,2026-02-06,2026-04-07,2026-02-10,2026-04-06,15.0,15.0,25.5,closed,B,,,False,0
+PO-24273,1,S006,AlpesMétal,France,Mécanique,2026-02-08,2026-02-27,2026-02-12,2026-02-27,9.0,9.0,8.1,closed,A,,,False,0
+PO-24453,1,S024,Cobalt Supplies,Belgique,Consommables,2026-02-08,2026-03-21,2026-02-10,2026-03-21,58.0,58.0,11.41,closed,C,,,False,0
+PO-24159,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-02-11,2026-03-21,2026-02-16,2026-03-23,12.0,12.0,10.09,closed,B,Capacité de production,Fournisseur,False,0
+PO-24159,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-02-11,2026-03-21,2026-02-16,2026-03-19,23.0,23.0,24.72,closed,B,,,False,0
+PO-24533,1,S020,Visserie Express,France,Consommables,2026-02-11,2026-03-14,2026-02-12,2026-03-12,5.0,5.0,6.34,closed,C,,,False,0
+PO-24533,2,S020,Visserie Express,France,Consommables,2026-02-11,2026-03-14,2026-02-12,2026-03-11,23.0,16.0,9.57,closed,C,,,False,0
+PO-24071,1,S012,Lyon Câblage,France,Électronique,2026-02-13,2026-03-01,2026-02-14,2026-03-03,7.0,7.0,22.44,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24071,2,S012,Lyon Câblage,France,Électronique,2026-02-13,2026-03-01,2026-02-14,2026-03-01,33.0,33.0,67.32,closed,B,,,False,0
+PO-24365,1,S005,MécaUsinage Rhône,France,Mécanique,2026-02-13,2026-03-11,2026-02-15,2026-03-10,19.0,19.0,234.34,closed,C,,,False,0
+PO-24129,1,S011,Fibre Pro,France,Fibres,2026-02-14,2026-03-11,2026-02-15,2026-03-09,29.0,29.0,7.5,closed,B,,,False,0
+PO-24598,1,S015,EmballagePlus,France,Consommables,2026-02-14,2026-02-21,2026-02-18,2026-02-19,37.0,37.0,16.15,closed,C,,,False,0
+PO-24190,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-02-17,2026-03-23,2026-02-18,2026-03-22,49.0,49.0,11.09,closed,A,,,False,0
+PO-24190,2,S002,PhotonTech GmbH,Allemagne,Optique,2026-02-17,2026-03-23,2026-02-18,2026-03-21,11.0,11.0,35.48,closed,A,,,False,0
+PO-24376,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-02-17,2026-03-20,2026-02-19,2026-03-20,200.0,200.0,8.09,closed,B,,,False,0
+PO-24376,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-02-17,2026-03-20,2026-02-19,2026-03-18,27.0,27.0,51.43,closed,B,,,False,0
+PO-24381,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-02-17,2026-04-03,2026-02-19,2026-04-02,73.0,73.0,15.4,closed,C,,,False,0
+PO-24571,1,S004,Verre & Précision,France,Optique,2026-02-17,2026-03-27,2026-02-17,2026-03-26,29.0,29.0,33.19,closed,C,,,False,0
+PO-24578,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-02-19,2026-03-21,2026-02-22,2026-03-18,21.0,21.0,10.06,closed,A,,,False,0
+PO-24505,1,S001,Optique Lumière SAS,France,Optique,2026-02-20,2026-03-14,2026-02-20,2026-03-13,13.0,13.0,69.5,closed,B,,,False,0
+PO-24429,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-02-21,2026-03-28,2026-02-26,2026-03-28,68.0,68.0,15.25,closed,C,,,False,0
+PO-24485,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-02-24,2026-04-03,2026-02-27,2026-04-01,31.0,31.0,9.11,closed,B,,,False,0
+PO-24485,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-02-24,2026-04-03,2026-02-27,2026-03-31,8.0,8.0,56.18,closed,B,,,False,0
+PO-24154,1,S011,Fibre Pro,France,Fibres,2026-02-27,2026-03-20,2026-03-01,2026-03-18,12.0,12.0,32.92,closed,B,,,False,0
+PO-24017,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-02-28,2026-04-04,2026-03-01,2026-04-03,71.0,71.0,39.9,closed,B,,,False,0
+PO-24017,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-02-28,2026-04-04,2026-03-01,2026-04-08,36.0,36.0,73.69,closed,B,Retard transport,Fournisseur,False,0
+PO-24228,1,S024,Cobalt Supplies,Belgique,Consommables,2026-03-01,2026-04-12,2026-03-05,2026-04-13,48.0,48.0,9.8,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24228,2,S024,Cobalt Supplies,Belgique,Consommables,2026-03-01,2026-04-12,2026-03-05,2026-04-09,95.0,95.0,229.97,closed,C,,,False,0
+PO-24228,3,S024,Cobalt Supplies,Belgique,Consommables,2026-03-01,2026-04-12,2026-03-05,2026-04-20,13.0,13.0,39.53,closed,C,Retard transport,Fournisseur,False,0
+PO-24338,1,S008,ElectroSud,Espagne,Électronique,2026-03-02,2026-04-08,2026-03-02,2026-04-08,19.0,19.0,104.56,closed,B,,,False,0
+PO-24338,2,S008,ElectroSud,Espagne,Électronique,2026-03-02,2026-04-08,2026-03-02,2026-04-11,19.0,19.0,82.74,closed,B,Capacité de production,Fournisseur,False,0
+PO-24534,1,S024,Cobalt Supplies,Belgique,Consommables,2026-03-02,2026-04-02,2026-03-06,2026-04-01,26.0,26.0,39.09,closed,C,,,False,0
+PO-24534,2,S024,Cobalt Supplies,Belgique,Consommables,2026-03-02,2026-04-02,2026-03-06,2026-03-31,30.0,30.0,44.4,closed,C,,,False,0
+PO-24615,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-02,2026-04-12,2026-03-04,2026-04-09,7.0,7.0,127.21,closed,C,,,False,0
+PO-24615,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-02,2026-04-12,2026-03-04,2026-04-09,6.0,6.0,20.32,closed,C,,,False,0
+PO-24615,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-02,2026-04-12,2026-03-04,2026-04-15,6.0,6.0,9.45,closed,C,Capacité de production,Fournisseur,False,0
+PO-24630,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-02,2026-04-17,2026-03-07,2026-04-17,42.0,42.0,154.85,closed,A,,,False,0
+PO-24630,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-02,2026-04-17,2026-03-07,2026-04-25,2.0,2.0,20.72,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24487,1,S023,AeroFibre,France,Fibres,2026-03-04,2026-04-04,2026-03-05,2026-04-02,7.0,7.0,20.18,closed,B,,,False,0
+PO-24487,2,S023,AeroFibre,France,Fibres,2026-03-04,2026-04-04,2026-03-05,2026-04-05,6.0,6.0,19.33,closed,B,Retard transport,Fournisseur,False,0
+PO-24487,3,S023,AeroFibre,France,Fibres,2026-03-04,2026-04-04,2026-03-05,,31.0,,46.0,cancelled,B,,,False,0
+PO-24572,1,S001,Optique Lumière SAS,France,Optique,2026-03-04,2026-03-24,2026-03-08,2026-03-21,41.0,41.0,61.83,closed,B,,,False,0
+PO-24572,2,S001,Optique Lumière SAS,France,Optique,2026-03-04,2026-03-24,2026-03-08,2026-03-23,42.0,42.0,120.73,closed,B,,,False,0
+PO-24562,1,S023,AeroFibre,France,Fibres,2026-03-05,2026-04-15,2026-03-10,2026-04-12,86.0,80.0,94.4,closed,B,,,False,0
+PO-24436,1,S019,QuartzLab,Allemagne,Optique,2026-03-06,2026-04-11,2026-03-06,2026-04-08,4.0,4.0,18.46,closed,A,,,False,0
+PO-24097,1,S006,AlpesMétal,France,Mécanique,2026-03-07,2026-03-30,2026-03-11,2026-03-27,36.0,36.0,8.1,closed,C,,,False,0
+PO-24097,2,S006,AlpesMétal,France,Mécanique,2026-03-07,2026-03-30,2026-03-11,2026-03-31,148.0,148.0,85.89,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24144,1,S008,ElectroSud,Espagne,Électronique,2026-03-07,2026-04-08,2026-03-08,2026-04-06,66.0,66.0,29.85,closed,C,,,False,0
+PO-24144,2,S008,ElectroSud,Espagne,Électronique,2026-03-07,2026-04-08,2026-03-08,2026-04-08,331.0,331.0,24.51,closed,C,,,False,0
+PO-24173,1,S021,NanoFab Corp,Japon,Composants laser,2026-03-07,2026-05-01,2026-03-11,2026-05-08,153.0,153.0,14.65,closed,B,Retard transport,Fournisseur,False,0
+PO-24380,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-03-07,2026-04-27,2026-03-07,2026-04-27,14.0,14.0,46.39,closed,C,,,False,0
+PO-24504,1,S006,AlpesMétal,France,Mécanique,2026-03-07,2026-04-17,2026-03-09,2026-04-18,55.0,55.0,34.06,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24375,1,S022,Isère Usinage,France,Mécanique,2026-03-08,2026-03-23,2026-03-08,2026-03-20,7.0,7.0,88.79,closed,C,,,False,0
+PO-24375,2,S022,Isère Usinage,France,Mécanique,2026-03-08,2026-03-23,2026-03-08,2026-03-22,27.0,27.0,21.17,closed,C,,,False,0
+PO-24558,1,S016,Micro Moteurs SA,France,Mécanique,2026-03-08,2026-03-25,2026-03-08,2026-03-23,24.0,24.0,16.81,closed,B,,,False,0
+PO-24580,1,S020,Visserie Express,France,Consommables,2026-03-08,2026-04-06,2026-03-12,2026-04-04,69.0,69.0,2.81,closed,B,,,False,0
+PO-24387,1,S021,NanoFab Corp,Japon,Composants laser,2026-03-09,2026-04-21,2026-03-09,2026-04-27,4.0,4.0,10.34,closed,B,Non renseigné,Fournisseur,False,0
+PO-24397,1,S016,Micro Moteurs SA,France,Mécanique,2026-03-09,2026-03-28,2026-03-14,2026-03-26,21.0,21.0,24.09,closed,B,,,False,0
+PO-24397,2,S016,Micro Moteurs SA,France,Mécanique,2026-03-09,2026-03-28,2026-03-14,2026-03-28,19.0,19.0,8.35,closed,B,,,False,0
+PO-24447,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-03-09,2026-04-29,2026-03-10,2026-04-27,37.0,37.0,53.29,closed,B,,,False,0
+PO-24447,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-03-09,2026-04-29,2026-03-10,2026-04-29,37.0,37.0,47.58,closed,B,,,False,0
+PO-24156,1,S021,NanoFab Corp,Japon,Composants laser,2026-03-10,2026-04-16,2026-03-15,2026-04-14,48.0,48.0,20.74,closed,C,,,False,0
+PO-24619,1,S011,Fibre Pro,France,Fibres,2026-03-10,2026-03-28,2026-03-10,2026-03-28,19.0,19.0,27.31,closed,C,,,False,0
+PO-24327,1,S015,EmballagePlus,France,Consommables,2026-03-11,2026-03-26,2026-03-12,2026-03-23,29.0,29.0,46.55,closed,A,,,False,0
+PO-24327,2,S015,EmballagePlus,France,Consommables,2026-03-11,2026-03-26,2026-03-12,2026-03-24,16.0,16.0,23.98,closed,A,,,False,0
+PO-24281,1,S008,ElectroSud,Espagne,Électronique,2026-03-14,2026-05-02,2026-03-16,2026-05-04,9.0,9.0,77.31,closed,C,Non renseigné,Fournisseur,False,0
+PO-24548,1,S007,Nordic Components AB,Suède,Électronique,2026-03-14,2026-04-26,2026-03-18,2026-04-25,177.0,177.0,5.65,closed,B,,,False,0
+PO-24548,2,S007,Nordic Components AB,Suède,Électronique,2026-03-14,2026-04-26,2026-03-18,2026-04-28,29.0,18.0,18.26,closed,B,Non renseigné,Fournisseur,False,0
+PO-24025,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-03-15,2026-04-26,2026-03-15,2026-04-30,39.0,39.0,25.87,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24304,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-03-15,2026-04-27,2026-03-16,2026-04-28,20.0,20.0,3.33,closed,C,Non renseigné,Fournisseur,False,0
+PO-24304,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-03-15,2026-04-27,2026-03-16,2026-05-04,7.0,7.0,121.73,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24051,1,S023,AeroFibre,France,Fibres,2026-03-16,2026-03-25,2026-03-17,2026-03-23,20.0,20.0,30.49,closed,B,,,False,0
+PO-24051,2,S023,AeroFibre,France,Fibres,2026-03-16,2026-03-25,2026-03-17,2026-03-22,8.0,8.0,41.73,closed,B,,,False,0
+PO-24101,1,S004,Verre & Précision,France,Optique,2026-03-16,2026-04-06,2026-03-20,2026-04-03,41.0,41.0,11.59,closed,B,,,False,0
+PO-24101,2,S004,Verre & Précision,France,Optique,2026-03-16,2026-04-06,2026-03-20,2026-04-03,60.0,60.0,17.82,closed,B,,,False,0
+PO-24197,1,S023,AeroFibre,France,Fibres,2026-03-16,2026-04-18,2026-03-18,2026-04-18,58.0,58.0,29.1,closed,A,,,False,0
+PO-24231,1,S011,Fibre Pro,France,Fibres,2026-03-16,2026-04-17,2026-03-17,2026-04-14,3.0,3.0,18.03,closed,B,,,False,0
+PO-24484,1,S005,MécaUsinage Rhône,France,Mécanique,2026-03-17,2026-03-28,2026-03-20,2026-03-26,25.0,25.0,28.26,closed,C,,,False,0
+PO-24484,2,S005,MécaUsinage Rhône,France,Mécanique,2026-03-17,2026-03-28,2026-03-20,2026-04-04,24.0,24.0,13.37,closed,C,Capacité de production,Fournisseur,False,0
+PO-24047,1,S011,Fibre Pro,France,Fibres,2026-03-18,2026-04-20,2026-03-20,2026-04-20,21.0,21.0,12.24,closed,C,,,False,0
+PO-24047,2,S011,Fibre Pro,France,Fibres,2026-03-18,2026-04-20,2026-03-20,2026-04-19,13.0,13.0,42.49,closed,C,,,False,0
+PO-24216,1,S023,AeroFibre,France,Fibres,2026-03-19,2026-04-06,2026-03-19,2026-04-03,41.0,41.0,27.5,closed,C,,,False,0
+PO-24024,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-03-20,2026-05-10,2026-03-23,2026-05-09,27.0,27.0,52.7,closed,C,,,False,0
+PO-24038,1,S006,AlpesMétal,France,Mécanique,2026-03-20,2026-05-03,2026-03-20,2026-05-11,36.0,36.0,28.98,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24054,1,S023,AeroFibre,France,Fibres,2026-03-20,2026-04-16,2026-03-22,2026-04-17,8.0,8.0,30.87,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24316,1,S016,Micro Moteurs SA,France,Mécanique,2026-03-20,2026-04-21,2026-03-21,2026-04-23,76.0,76.0,38.49,closed,A,Retard transport,Transporteur,False,0
+PO-24567,1,S008,ElectroSud,Espagne,Électronique,2026-03-21,2026-04-26,2026-03-23,2026-04-26,77.0,77.0,287.6,closed,C,,,False,0
+PO-24567,2,S008,ElectroSud,Espagne,Électronique,2026-03-21,2026-04-26,2026-03-23,2026-04-23,16.0,16.0,4.07,closed,C,,,False,0
+PO-24607,1,S006,AlpesMétal,France,Mécanique,2026-03-21,2026-04-05,2026-03-23,2026-04-03,5.0,5.0,28.99,closed,C,,,False,0
+PO-24607,2,S006,AlpesMétal,France,Mécanique,2026-03-21,2026-04-05,2026-03-23,2026-04-17,29.0,29.0,160.6,closed,C,Capacité de production,Fournisseur,False,0
+PO-24607,3,S006,AlpesMétal,France,Mécanique,2026-03-21,2026-04-05,2026-03-23,2026-04-02,5.0,4.0,40.87,closed,C,,,False,0
+PO-24175,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-03-22,2026-04-28,2026-03-22,2026-04-27,21.0,21.0,39.72,closed,C,,,False,0
+PO-24610,1,S001,Optique Lumière SAS,France,Optique,2026-03-22,2026-04-21,2026-03-26,2026-04-20,15.0,15.0,23.42,closed,C,,,False,0
+PO-24583,1,S024,Cobalt Supplies,Belgique,Consommables,2026-03-23,2026-04-28,2026-03-28,2026-04-26,60.0,60.0,39.72,closed,C,,,False,0
+PO-24583,2,S024,Cobalt Supplies,Belgique,Consommables,2026-03-23,2026-04-28,2026-03-28,2026-04-27,43.0,35.0,47.11,closed,C,,,False,0
+PO-24583,3,S024,Cobalt Supplies,Belgique,Consommables,2026-03-23,2026-04-28,2026-03-28,2026-04-28,11.0,11.0,35.56,closed,C,,,False,0
+PO-24349,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-03-25,2026-05-12,2026-03-28,2026-05-09,6.0,6.0,16.89,closed,C,,,False,0
+PO-24434,1,S011,Fibre Pro,France,Fibres,2026-03-25,2026-04-15,2026-03-28,2026-04-15,26.0,26.0,9.49,closed,A,,,False,0
+PO-24250,1,S011,Fibre Pro,France,Fibres,2026-03-26,2026-04-13,2026-03-26,2026-04-11,78.0,78.0,28.58,closed,A,,,False,0
+PO-24459,1,S021,NanoFab Corp,Japon,Composants laser,2026-03-26,2026-05-02,2026-03-26,,22.0,,15.46,cancelled,B,,,False,0
+PO-24459,2,S021,NanoFab Corp,Japon,Composants laser,2026-03-26,2026-05-02,2026-03-26,2026-05-02,43.0,43.0,20.51,closed,B,,,False,0
+PO-24459,3,S021,NanoFab Corp,Japon,Composants laser,2026-03-26,2026-05-02,2026-03-26,2026-05-09,58.0,58.0,54.48,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24232,1,S023,AeroFibre,France,Fibres,2026-03-29,2026-04-15,2026-04-02,2026-04-16,13.0,13.0,14.47,closed,C,Non renseigné,Fournisseur,False,0
+PO-24347,1,S004,Verre & Précision,France,Optique,2026-03-29,2026-04-30,2026-03-30,2026-04-27,17.0,17.0,21.52,closed,B,,,False,0
+PO-24443,1,S020,Visserie Express,France,Consommables,2026-03-30,2026-04-24,2026-03-31,2026-04-23,12.0,12.0,84.68,closed,A,,,False,0
+PO-24443,2,S020,Visserie Express,France,Consommables,2026-03-30,2026-04-24,2026-03-31,2026-04-24,30.0,30.0,89.83,closed,A,,,False,0
+PO-24041,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-03-31,2026-05-19,2026-04-04,2026-05-17,3.0,3.0,10.0,closed,B,,,False,0
+PO-24041,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-03-31,2026-05-19,2026-04-04,2026-05-24,38.0,38.0,34.7,closed,B,Capacité de production,Fournisseur,False,0
+PO-24557,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-03-31,2026-05-15,2026-04-03,2026-05-13,32.0,32.0,19.01,closed,B,,,False,0
+PO-24052,1,S004,Verre & Précision,France,Optique,2026-04-01,2026-05-04,2026-04-03,2026-05-03,10.0,10.0,48.57,closed,B,,,False,0
+PO-24055,1,S011,Fibre Pro,France,Fibres,2026-04-02,2026-04-30,2026-04-06,2026-04-29,4.0,3.0,47.53,closed,C,,,False,0
+PO-24043,1,S022,Isère Usinage,France,Mécanique,2026-04-04,2026-05-08,2026-04-06,2026-05-05,10.0,10.0,65.63,closed,C,,,False,0
+PO-24004,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-04-05,2026-05-12,2026-04-05,2026-05-20,7.0,7.0,48.89,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24004,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-04-05,2026-05-12,2026-04-05,2026-05-17,23.0,23.0,8.59,closed,B,Non renseigné,Fournisseur,False,0
+PO-24626,1,S007,Nordic Components AB,Suède,Électronique,2026-04-05,2026-05-02,2026-04-06,2026-05-03,14.0,14.0,74.26,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24626,2,S007,Nordic Components AB,Suède,Électronique,2026-04-05,2026-05-02,2026-04-06,2026-05-01,48.0,48.0,77.13,closed,B,,,False,0
+PO-24626,3,S007,Nordic Components AB,Suède,Électronique,2026-04-05,2026-05-02,2026-04-06,2026-05-04,41.0,41.0,29.21,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24039,1,S005,MécaUsinage Rhône,France,Mécanique,2026-04-06,2026-04-27,2026-04-07,2026-05-27,34.0,24.0,27.2,closed,A,Capacité de production,Fournisseur,False,0
+PO-24217,1,S006,AlpesMétal,France,Mécanique,2026-04-06,2026-04-24,2026-04-09,2026-04-21,38.0,38.0,47.67,closed,B,,,False,0
+PO-24083,1,S006,AlpesMétal,France,Mécanique,2026-04-07,2026-04-27,2026-04-07,2026-04-26,49.0,49.0,40.64,closed,A,,,False,0
+PO-24399,1,S006,AlpesMétal,France,Mécanique,2026-04-07,2026-04-29,2026-04-11,2026-04-28,110.0,110.0,85.83,closed,A,,,False,0
+PO-24079,1,S011,Fibre Pro,France,Fibres,2026-04-08,2026-04-26,2026-04-11,2026-04-27,24.0,24.0,9.48,closed,C,Capacité de production,Fournisseur,False,0
+PO-24383,1,S006,AlpesMétal,France,Mécanique,2026-04-08,2026-05-04,2026-04-08,2026-05-12,23.0,23.0,108.73,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24383,2,S006,AlpesMétal,France,Mécanique,2026-04-08,2026-05-04,2026-04-08,2026-05-10,30.0,30.0,28.16,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24383,3,S006,AlpesMétal,France,Mécanique,2026-04-08,2026-05-04,2026-04-08,2026-05-02,45.0,45.0,37.87,closed,C,,,False,0
+PO-24509,1,S018,Coatings Expert,France,Traitements optiques,2026-04-08,2026-04-24,2026-04-08,2026-04-24,3.0,3.0,14.74,closed,B,,,False,0
+PO-24509,2,S018,Coatings Expert,France,Traitements optiques,2026-04-08,2026-04-24,2026-04-08,2026-04-22,131.0,131.0,7.81,closed,B,,,False,0
+PO-24603,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-04-08,2026-05-18,2026-04-08,2026-05-16,20.0,20.0,268.95,closed,C,,,False,0
+PO-24634,1,S012,Lyon Câblage,France,Électronique,2026-04-08,2026-05-03,2026-04-13,,6.0,,51.58,cancelled,B,,,False,0
+PO-24414,1,S015,EmballagePlus,France,Consommables,2026-04-09,2026-05-02,2026-04-09,2026-04-30,39.0,39.0,106.3,closed,C,,,False,0
+PO-24471,1,S008,ElectroSud,Espagne,Électronique,2026-04-10,2026-05-20,2026-04-13,2026-05-20,39.0,39.0,26.73,closed,B,,,False,0
+PO-24623,1,S007,Nordic Components AB,Suède,Électronique,2026-04-10,2026-05-30,2026-04-11,2026-05-30,36.0,36.0,14.11,closed,C,,,False,0
+PO-24177,1,S006,AlpesMétal,France,Mécanique,2026-04-11,2026-05-22,2026-04-16,2026-05-31,69.0,69.0,31.73,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24177,2,S006,AlpesMétal,France,Mécanique,2026-04-11,2026-05-22,2026-04-16,2026-06-04,22.0,22.0,20.33,closed,C,Retard transport,Fournisseur,False,0
+PO-24177,3,S006,AlpesMétal,France,Mécanique,2026-04-11,2026-05-22,2026-04-16,2026-05-26,30.0,30.0,117.78,closed,C,Capacité de production,Fournisseur,False,0
+PO-24182,1,S018,Coatings Expert,France,Traitements optiques,2026-04-11,2026-05-06,2026-04-16,2026-05-03,32.0,32.0,46.91,closed,C,,,False,0
+PO-24393,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-04-15,2026-05-20,2026-04-18,2026-05-20,21.0,21.0,13.85,closed,B,,,False,0
+PO-24542,1,S014,Poly Plast,Italie,Consommables,2026-04-15,2026-05-30,2026-04-20,2026-05-29,21.0,21.0,24.32,closed,B,,,False,0
+PO-24329,1,S021,NanoFab Corp,Japon,Composants laser,2026-04-16,2026-06-08,2026-04-16,2026-06-29,136.0,80.0,72.96,closed,C,Capacité de production,Fournisseur,False,0
+PO-24579,1,S024,Cobalt Supplies,Belgique,Consommables,2026-04-17,2026-06-03,2026-04-19,2026-06-05,5.0,5.0,17.42,closed,A,Non renseigné,Fournisseur,False,0
+PO-24413,1,S021,NanoFab Corp,Japon,Composants laser,2026-04-19,2026-05-24,2026-04-21,2026-05-23,35.0,35.0,36.93,closed,B,,,False,0
+PO-24413,2,S021,NanoFab Corp,Japon,Composants laser,2026-04-19,2026-05-24,2026-04-21,2026-05-24,156.0,156.0,70.88,closed,B,,,False,0
+PO-24624,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-04-19,2026-05-12,2026-04-22,2026-05-13,102.0,102.0,16.24,closed,B,Non renseigné,Fournisseur,False,0
+PO-24104,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-04-21,2026-05-30,2026-04-22,2026-05-29,32.0,32.0,26.03,closed,A,,,False,0
+PO-24263,1,S011,Fibre Pro,France,Fibres,2026-04-21,2026-05-11,2026-04-21,2026-05-08,52.0,52.0,45.22,closed,C,,,False,0
+PO-24263,2,S011,Fibre Pro,France,Fibres,2026-04-21,2026-05-11,2026-04-21,2026-05-10,133.0,133.0,14.29,closed,C,,,False,0
+PO-24343,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-04-21,2026-05-26,2026-04-22,2026-05-26,17.0,17.0,36.82,closed,C,,,False,0
+PO-24343,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-04-21,2026-05-26,2026-04-22,2026-05-25,44.0,44.0,31.71,closed,C,,,False,0
+PO-24464,1,S011,Fibre Pro,France,Fibres,2026-04-22,2026-05-21,2026-04-22,2026-05-19,5.0,5.0,53.12,closed,C,,,False,0
+PO-24497,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-04-23,2026-06-03,2026-04-25,2026-06-11,117.0,117.0,47.41,closed,C,Retard transport,Transporteur,False,0
+PO-24044,1,S001,Optique Lumière SAS,France,Optique,2026-04-27,2026-05-17,2026-04-30,2026-05-16,132.0,132.0,132.05,closed,A,,,False,0
+PO-24095,1,S006,AlpesMétal,France,Mécanique,2026-04-27,2026-05-16,2026-04-28,2026-05-15,42.0,42.0,340.83,closed,A,,,False,0
+PO-24492,1,S012,Lyon Câblage,France,Électronique,2026-04-27,2026-05-27,2026-04-28,2026-05-26,15.0,15.0,33.34,closed,C,,,False,0
+PO-24492,2,S012,Lyon Câblage,France,Électronique,2026-04-27,2026-05-27,2026-04-28,2026-05-25,40.0,40.0,4.72,closed,C,,,False,0
+PO-24492,3,S012,Lyon Câblage,France,Électronique,2026-04-27,2026-05-27,2026-04-28,2026-05-26,48.0,28.0,21.07,closed,C,,,False,0
+PO-24478,1,S018,Coatings Expert,France,Traitements optiques,2026-04-29,2026-06-03,2026-04-30,2026-06-03,42.0,42.0,43.07,closed,C,,,False,0
+PO-24478,2,S018,Coatings Expert,France,Traitements optiques,2026-04-29,2026-06-03,2026-04-30,2026-06-23,50.0,50.0,10.96,closed,C,Capacité de production,Fournisseur,False,0
+PO-24174,1,S012,Lyon Câblage,France,Électronique,2026-04-30,2026-05-19,2026-05-05,2026-05-19,80.0,80.0,77.1,closed,C,,,False,0
+PO-24306,1,S006,AlpesMétal,France,Mécanique,2026-05-01,2026-06-06,2026-05-01,2026-06-09,13.0,13.0,19.39,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24592,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-02,2026-06-09,2026-05-06,2026-06-08,19.0,19.0,25.23,closed,C,,,False,0
+PO-24592,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-02,2026-06-09,2026-05-06,,21.0,,18.06,cancelled,C,,,False,0
+PO-24165,1,S008,ElectroSud,Espagne,Électronique,2026-05-03,2026-06-03,2026-05-03,2026-06-03,110.0,110.0,19.51,closed,B,,,False,0
+PO-24165,2,S008,ElectroSud,Espagne,Électronique,2026-05-03,2026-06-03,2026-05-03,2026-05-31,14.0,14.0,23.11,closed,B,,,False,0
+PO-24359,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-05-03,2026-05-31,2026-05-08,2026-05-29,37.0,34.0,8.91,closed,C,,,False,0
+PO-24359,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-05-03,2026-05-31,2026-05-08,2026-05-31,5.0,5.0,77.6,closed,C,,,False,0
+PO-24160,1,S022,Isère Usinage,France,Mécanique,2026-05-04,2026-06-07,2026-05-04,2026-06-07,30.0,30.0,28.76,closed,A,,,False,0
+PO-24293,1,S024,Cobalt Supplies,Belgique,Consommables,2026-05-04,2026-05-26,2026-05-05,2026-05-24,45.0,45.0,16.07,closed,A,,,False,0
+PO-24307,1,S006,AlpesMétal,France,Mécanique,2026-05-04,2026-05-20,2026-05-04,2026-05-24,41.0,23.0,43.04,closed,C,Retard transport,Fournisseur,False,0
+PO-24476,1,S006,AlpesMétal,France,Mécanique,2026-05-04,2026-06-11,2026-05-09,2026-06-11,15.0,15.0,36.66,closed,C,,,False,0
+PO-24152,1,S011,Fibre Pro,France,Fibres,2026-05-05,2026-06-06,2026-05-06,2026-06-04,22.0,22.0,43.46,closed,B,,,False,0
+PO-24152,2,S011,Fibre Pro,France,Fibres,2026-05-05,2026-06-06,2026-05-06,2026-06-04,11.0,11.0,186.22,closed,B,,,False,0
+PO-24291,1,S018,Coatings Expert,France,Traitements optiques,2026-05-05,2026-06-05,2026-05-08,2026-06-09,7.0,7.0,10.67,closed,B,Non renseigné,Fournisseur,False,0
+PO-24421,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-05-05,2026-05-26,2026-05-08,2026-05-24,44.0,40.0,25.35,closed,C,,,False,0
+PO-24260,1,S005,MécaUsinage Rhône,France,Mécanique,2026-05-06,2026-05-26,2026-05-10,2026-05-27,23.0,23.0,8.52,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24260,2,S005,MécaUsinage Rhône,France,Mécanique,2026-05-06,2026-05-26,2026-05-10,2026-05-25,33.0,33.0,44.42,closed,B,,,False,0
+PO-24361,1,S020,Visserie Express,France,Consommables,2026-05-06,2026-06-17,2026-05-09,2026-06-14,23.0,23.0,11.3,closed,C,,,False,0
+PO-24382,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-05-06,2026-06-22,2026-05-11,2026-06-22,9.0,9.0,25.74,closed,C,,,False,0
+PO-24082,1,S024,Cobalt Supplies,Belgique,Consommables,2026-05-07,2026-06-18,2026-05-12,2026-06-15,43.0,43.0,38.16,closed,A,,,False,0
+PO-24082,2,S024,Cobalt Supplies,Belgique,Consommables,2026-05-07,2026-06-18,2026-05-12,2026-06-19,4.0,4.0,35.71,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24082,3,S024,Cobalt Supplies,Belgique,Consommables,2026-05-07,2026-06-18,2026-05-12,2026-06-18,39.0,39.0,7.41,closed,A,,,False,0
+PO-24142,1,S015,EmballagePlus,France,Consommables,2026-05-08,2026-05-26,2026-05-12,2026-05-26,5.0,5.0,41.79,closed,C,,,False,0
+PO-24631,1,S012,Lyon Câblage,France,Électronique,2026-05-09,2026-06-03,2026-05-14,2026-06-03,38.0,38.0,71.56,closed,B,,,False,0
+PO-24631,2,S012,Lyon Câblage,France,Électronique,2026-05-09,2026-06-03,2026-05-14,2026-06-01,50.0,50.0,21.51,closed,B,,,False,0
+PO-24631,3,S012,Lyon Câblage,France,Électronique,2026-05-09,2026-06-03,2026-05-14,2026-06-01,86.0,86.0,20.29,closed,B,,,False,0
+PO-24006,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-05-11,2026-06-22,2026-05-15,,7.0,,19.85,cancelled,B,,,False,0
+PO-24084,1,S023,AeroFibre,France,Fibres,2026-05-11,2026-06-22,2026-05-13,2026-06-20,65.0,65.0,33.87,closed,A,,,False,0
+PO-24130,1,S008,ElectroSud,Espagne,Électronique,2026-05-11,2026-06-17,2026-05-11,2026-06-17,38.0,38.0,53.98,closed,C,,,False,0
+PO-24496,1,S011,Fibre Pro,France,Fibres,2026-05-12,2026-06-17,2026-05-12,2026-06-14,62.0,62.0,7.9,closed,B,,,False,0
+PO-24226,1,S023,AeroFibre,France,Fibres,2026-05-14,2026-05-25,2026-05-19,2026-05-27,8.0,8.0,46.24,closed,A,Capacité de production,Fournisseur,False,0
+PO-24226,2,S023,AeroFibre,France,Fibres,2026-05-14,2026-05-25,2026-05-19,2026-05-22,7.0,7.0,45.67,closed,A,,,False,0
+PO-24527,1,S011,Fibre Pro,France,Fibres,2026-05-16,2026-05-29,2026-05-17,2026-05-27,63.0,63.0,23.45,closed,B,,,False,0
+PO-24527,2,S011,Fibre Pro,France,Fibres,2026-05-16,2026-05-29,2026-05-17,2026-05-27,190.0,190.0,32.47,closed,B,,,False,0
+PO-24056,1,S018,Coatings Expert,France,Traitements optiques,2026-05-17,2026-06-02,2026-05-21,2026-05-31,22.0,22.0,32.19,closed,C,,,False,0
+PO-24237,1,S022,Isère Usinage,France,Mécanique,2026-05-17,2026-06-09,2026-05-21,2026-06-06,27.0,27.0,29.34,closed,B,,,False,0
+PO-24445,1,S014,Poly Plast,Italie,Consommables,2026-05-17,2026-06-28,2026-05-20,2026-06-26,39.0,39.0,71.51,closed,B,,,False,0
+PO-24445,2,S014,Poly Plast,Italie,Consommables,2026-05-17,2026-06-28,2026-05-20,2026-06-26,8.0,8.0,110.71,closed,B,,,False,0
+PO-24445,3,S014,Poly Plast,Italie,Consommables,2026-05-17,2026-06-28,2026-05-20,2026-07-07,3.0,3.0,21.25,closed,B,Capacité de production,Fournisseur,False,0
+PO-24568,1,S006,AlpesMétal,France,Mécanique,2026-05-17,2026-06-09,2026-05-20,2026-06-10,3.0,3.0,27.28,closed,A,Capacité de production,Fournisseur,False,0
+PO-24541,1,S004,Verre & Précision,France,Optique,2026-05-19,2026-06-06,2026-05-24,2026-06-06,41.0,41.0,11.09,closed,C,,,False,0
+PO-24541,2,S004,Verre & Précision,France,Optique,2026-05-19,2026-06-06,2026-05-24,2026-06-10,18.0,18.0,69.87,closed,C,Capacité de production,Fournisseur,False,0
+PO-24541,3,S004,Verre & Précision,France,Optique,2026-05-19,2026-06-06,2026-05-24,2026-06-03,3.0,2.0,19.73,closed,C,,,False,0
+PO-24111,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-20,2026-06-11,2026-05-21,,14.0,,9.58,cancelled,C,,,False,0
+PO-24248,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-22,2026-07-10,2026-05-27,2026-07-12,45.0,45.0,39.0,closed,B,Capacité de production,Fournisseur,False,0
+PO-24187,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-23,2026-07-10,2026-05-28,2026-07-10,176.0,110.0,28.46,closed,B,,,False,0
+PO-24554,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-23,2026-07-03,2026-05-23,2026-06-30,20.0,20.0,19.52,closed,B,,,False,0
+PO-24287,1,S006,AlpesMétal,France,Mécanique,2026-05-24,2026-06-11,2026-05-25,2026-06-09,27.0,27.0,16.13,closed,B,,,False,0
+PO-24360,1,S024,Cobalt Supplies,Belgique,Consommables,2026-05-25,2026-06-28,2026-05-29,2026-06-26,3.0,3.0,43.7,closed,B,,,False,0
+PO-24001,1,S018,Coatings Expert,France,Traitements optiques,2026-05-26,2026-06-04,2026-05-28,2026-06-03,7.0,7.0,36.68,closed,C,,,False,0
+PO-24001,2,S018,Coatings Expert,France,Traitements optiques,2026-05-26,2026-06-04,2026-05-28,2026-06-05,76.0,76.0,48.13,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24001,3,S018,Coatings Expert,France,Traitements optiques,2026-05-26,2026-06-04,2026-05-28,2026-06-01,83.0,83.0,29.26,closed,C,,,False,0
+PO-24351,1,S016,Micro Moteurs SA,France,Mécanique,2026-05-26,2026-06-09,2026-05-30,2026-06-06,15.0,15.0,19.73,closed,C,,,False,0
+PO-24358,1,S023,AeroFibre,France,Fibres,2026-05-26,2026-06-08,2026-05-27,2026-06-06,31.0,31.0,120.39,closed,B,,,False,0
+PO-24482,1,S012,Lyon Câblage,France,Électronique,2026-05-26,2026-06-18,2026-05-30,2026-06-16,7.0,7.0,15.34,closed,B,,,False,0
+PO-24449,1,S020,Visserie Express,France,Consommables,2026-05-27,2026-06-17,2026-06-01,2026-06-15,36.0,36.0,46.11,closed,C,,,False,0
+PO-24449,2,S020,Visserie Express,France,Consommables,2026-05-27,2026-06-17,2026-06-01,2026-06-18,32.0,32.0,91.17,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24489,1,S008,ElectroSud,Espagne,Électronique,2026-05-27,2026-07-16,2026-05-28,2026-07-18,17.0,17.0,56.45,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24586,1,S011,Fibre Pro,France,Fibres,2026-05-28,2026-06-23,2026-06-01,2026-06-27,4.0,4.0,35.33,closed,A,Capacité de production,Fournisseur,False,0
+PO-24337,1,S014,Poly Plast,Italie,Consommables,2026-05-29,2026-07-05,2026-06-01,2026-07-04,33.0,33.0,73.82,closed,C,,,False,0
+PO-24337,2,S014,Poly Plast,Italie,Consommables,2026-05-29,2026-07-05,2026-06-01,2026-07-04,36.0,36.0,33.87,closed,C,,,False,0
+PO-24337,3,S014,Poly Plast,Italie,Consommables,2026-05-29,2026-07-05,2026-06-01,2026-07-11,31.0,31.0,65.35,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24353,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-29,2026-07-09,2026-06-01,2026-07-12,39.0,39.0,26.17,closed,C,Retard transport,Transporteur,False,0
+PO-24353,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-05-29,2026-07-09,2026-06-01,2026-07-13,44.0,39.0,38.0,closed,C,Retard transport,Transporteur,False,0
+PO-24230,1,S014,Poly Plast,Italie,Consommables,2026-05-30,2026-07-10,2026-06-02,2026-07-08,85.0,85.0,31.8,closed,A,,,False,0
+PO-24354,1,S012,Lyon Câblage,France,Électronique,2026-05-30,2026-06-04,2026-05-30,2026-06-03,83.0,83.0,7.7,closed,C,,,False,0
+PO-24479,1,S022,Isère Usinage,France,Mécanique,2026-06-01,2026-06-16,2026-06-03,2026-06-19,23.0,23.0,75.85,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24080,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-02,2026-07-15,2026-06-04,2026-07-15,39.0,39.0,56.05,closed,B,,,False,0
+PO-24080,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-02,2026-07-15,2026-06-04,2026-07-14,14.0,14.0,14.5,closed,B,,,False,0
+PO-24080,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-02,2026-07-15,2026-06-04,2026-07-16,43.0,43.0,11.78,closed,B,Capacité de production,Fournisseur,False,0
+PO-24386,1,S023,AeroFibre,France,Fibres,2026-06-03,2026-06-19,2026-06-07,2026-06-19,28.0,28.0,6.83,closed,B,,,False,0
+PO-24386,2,S023,AeroFibre,France,Fibres,2026-06-03,2026-06-19,2026-06-07,2026-06-18,104.0,104.0,311.09,closed,B,,,False,0
+PO-24114,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-04,2026-07-30,2026-06-08,2026-08-10,26.0,26.0,40.3,closed,A,Retard de confirmation,Fournisseur,False,0
+PO-24323,1,S015,EmballagePlus,France,Consommables,2026-06-04,2026-07-17,2026-06-07,,34.0,,13.88,cancelled,C,,,False,0
+PO-24590,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-04,2026-07-17,2026-06-07,2026-07-17,38.0,38.0,15.16,closed,A,,,False,0
+PO-24590,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-04,2026-07-17,2026-06-07,2026-07-29,10.0,10.0,52.22,closed,A,Retard transport,Transporteur,False,0
+PO-24590,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-04,2026-07-17,2026-06-07,2026-07-17,19.0,19.0,48.03,closed,A,,,False,0
+PO-24241,1,S021,NanoFab Corp,Japon,Composants laser,2026-06-05,2026-07-21,2026-06-06,2026-07-21,2.0,1.0,91.94,closed,B,,,False,0
+PO-24506,1,S024,Cobalt Supplies,Belgique,Consommables,2026-06-06,2026-07-28,2026-06-08,2026-07-28,18.0,18.0,31.74,closed,B,,,False,0
+PO-24604,1,S012,Lyon Câblage,France,Électronique,2026-06-06,2026-07-03,2026-06-09,2026-07-03,22.0,22.0,67.74,closed,A,,,False,0
+PO-24108,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-06-08,2026-07-18,2026-06-12,2026-07-15,59.0,59.0,10.0,closed,B,,,False,0
+PO-24483,1,S004,Verre & Précision,France,Optique,2026-06-11,2026-07-13,2026-06-14,2026-07-13,22.0,20.0,32.1,closed,C,,,False,0
+PO-24202,1,S011,Fibre Pro,France,Fibres,2026-06-13,2026-07-11,2026-06-15,2026-07-08,56.0,56.0,18.72,closed,C,,,False,0
+PO-24202,2,S011,Fibre Pro,France,Fibres,2026-06-13,2026-07-11,2026-06-15,2026-07-11,130.0,115.0,49.14,closed,C,,,False,0
+PO-24289,1,S018,Coatings Expert,France,Traitements optiques,2026-06-13,2026-07-17,2026-06-16,2026-07-17,43.0,43.0,10.24,closed,B,,,False,0
+PO-24289,2,S018,Coatings Expert,France,Traitements optiques,2026-06-13,2026-07-17,2026-06-16,2026-07-14,33.0,33.0,23.18,closed,B,,,False,0
+PO-24528,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-06-13,2026-07-14,2026-06-16,2026-07-24,6.0,6.0,22.8,closed,A,Capacité de production,Fournisseur,False,0
+PO-24132,1,S005,MécaUsinage Rhône,France,Mécanique,2026-06-15,2026-07-02,2026-06-15,2026-07-01,18.0,18.0,88.54,closed,C,,,False,0
+PO-24132,2,S005,MécaUsinage Rhône,France,Mécanique,2026-06-15,2026-07-02,2026-06-15,2026-07-01,12.0,12.0,31.7,closed,C,,,False,0
+PO-24132,3,S005,MécaUsinage Rhône,France,Mécanique,2026-06-15,2026-07-02,2026-06-15,2026-07-01,69.0,69.0,12.86,closed,C,,,False,0
+PO-24199,1,S021,NanoFab Corp,Japon,Composants laser,2026-06-15,2026-07-22,2026-06-20,2026-07-22,2.0,2.0,20.14,closed,C,,,False,0
+PO-24199,2,S021,NanoFab Corp,Japon,Composants laser,2026-06-15,2026-07-22,2026-06-20,2026-07-20,40.0,40.0,11.88,closed,C,,,False,0
+PO-24428,1,S023,AeroFibre,France,Fibres,2026-06-18,2026-07-17,2026-06-21,2026-07-16,26.0,26.0,28.44,closed,B,,,False,0
+PO-24233,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-06-21,2026-07-28,2026-06-23,2026-07-27,6.0,6.0,17.38,closed,A,,,False,0
+PO-24400,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-06-21,2026-08-12,2026-06-22,2026-08-14,75.0,58.0,20.74,closed,C,Non renseigné,Fournisseur,False,0
+PO-24418,1,S024,Cobalt Supplies,Belgique,Consommables,2026-06-22,2026-07-29,2026-06-22,2026-07-26,20.0,20.0,127.01,closed,B,,,False,0
+PO-24538,1,S021,NanoFab Corp,Japon,Composants laser,2026-06-22,2026-08-28,2026-06-24,2026-09-21,12.0,12.0,11.74,closed,B,Non renseigné,Fournisseur,False,0
+PO-24328,1,S005,MécaUsinage Rhône,France,Mécanique,2026-06-23,2026-07-06,2026-06-28,2026-07-03,39.0,39.0,39.39,closed,A,,,False,0
+PO-24328,2,S005,MécaUsinage Rhône,France,Mécanique,2026-06-23,2026-07-06,2026-06-28,2026-07-03,35.0,35.0,13.15,closed,A,,,False,0
+PO-24189,1,S012,Lyon Câblage,France,Électronique,2026-06-27,2026-07-30,2026-07-02,2026-07-28,49.0,49.0,72.34,closed,A,,,False,0
+PO-24547,1,S011,Fibre Pro,France,Fibres,2026-06-27,2026-07-23,2026-06-28,2026-07-21,15.0,15.0,23.87,closed,B,,,False,0
+PO-24401,1,S011,Fibre Pro,France,Fibres,2026-06-28,2026-07-28,2026-07-02,2026-07-27,146.0,146.0,74.18,closed,B,,,False,0
+PO-24170,1,S012,Lyon Câblage,France,Électronique,2026-06-29,2026-07-18,2026-07-04,2026-07-21,8.0,8.0,7.27,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24170,2,S012,Lyon Câblage,France,Électronique,2026-06-29,2026-07-18,2026-07-04,2026-07-17,60.0,60.0,60.46,closed,B,,,False,0
+PO-24575,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-06-29,2026-08-11,2026-06-29,2026-08-11,16.0,16.0,71.2,closed,C,,,False,0
+PO-24049,1,S012,Lyon Câblage,France,Électronique,2026-06-30,2026-07-22,2026-07-03,2026-07-20,61.0,61.0,33.95,closed,C,,,False,0
+PO-24336,1,S020,Visserie Express,France,Consommables,2026-07-02,2026-07-27,2026-07-07,2026-07-27,6.0,6.0,61.66,closed,C,,,False,0
+PO-24518,1,S018,Coatings Expert,France,Traitements optiques,2026-07-02,2026-08-14,2026-07-07,2026-08-13,36.0,36.0,25.56,closed,B,,,False,0
+PO-24050,1,S023,AeroFibre,France,Fibres,2026-07-04,2026-07-29,2026-07-05,2026-07-27,12.0,12.0,64.38,closed,C,,,False,0
+PO-24136,1,S011,Fibre Pro,France,Fibres,2026-07-04,2026-08-13,2026-07-04,2026-08-12,89.0,89.0,40.82,closed,C,,,False,0
+PO-24036,1,S016,Micro Moteurs SA,France,Mécanique,2026-07-08,2026-08-16,2026-07-11,2026-08-17,21.0,21.0,125.75,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24256,1,S011,Fibre Pro,France,Fibres,2026-07-08,2026-08-05,2026-07-08,2026-08-04,41.0,36.0,28.23,closed,C,,,False,0
+PO-24256,2,S011,Fibre Pro,France,Fibres,2026-07-08,2026-08-05,2026-07-08,2026-08-02,16.0,16.0,158.18,closed,C,,,False,0
+PO-24531,1,S011,Fibre Pro,France,Fibres,2026-07-08,2026-07-30,2026-07-11,2026-07-28,60.0,60.0,10.65,closed,B,,,False,0
+PO-24315,1,S008,ElectroSud,Espagne,Électronique,2026-07-09,2026-08-31,2026-07-12,2026-08-30,185.0,185.0,17.26,closed,A,,,False,0
+PO-24460,1,S006,AlpesMétal,France,Mécanique,2026-07-09,2026-08-04,2026-07-14,2026-08-01,14.0,14.0,7.04,closed,B,,,False,0
+PO-24584,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-07-09,2026-08-16,2026-07-10,2026-08-16,6.0,6.0,19.65,closed,C,,,False,0
+PO-24034,1,S020,Visserie Express,France,Consommables,2026-07-11,2026-07-31,2026-07-15,2026-08-01,105.0,105.0,23.28,closed,A,Capacité de production,Fournisseur,False,0
+PO-24034,2,S020,Visserie Express,France,Consommables,2026-07-11,2026-07-31,2026-07-15,2026-07-31,9.0,9.0,4.81,closed,A,,,False,0
+PO-24100,1,S005,MécaUsinage Rhône,France,Mécanique,2026-07-13,2026-07-19,2026-07-18,2026-07-18,22.0,22.0,14.73,closed,C,,,False,0
+PO-24100,2,S005,MécaUsinage Rhône,France,Mécanique,2026-07-13,2026-07-19,2026-07-18,2026-07-27,70.0,70.0,10.82,closed,C,Capacité de production,Fournisseur,False,0
+PO-24100,3,S005,MécaUsinage Rhône,France,Mécanique,2026-07-13,2026-07-19,2026-07-18,2026-07-17,25.0,25.0,30.79,closed,C,,,False,0
+PO-24298,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-07-13,2026-08-22,2026-07-14,2026-08-21,24.0,24.0,26.62,closed,B,,,False,0
+PO-24456,1,S023,AeroFibre,France,Fibres,2026-07-14,2026-07-29,2026-07-18,2026-07-28,56.0,56.0,70.75,closed,A,,,False,0
+PO-24310,1,S015,EmballagePlus,France,Consommables,2026-07-16,2026-08-16,2026-07-19,2026-08-15,14.0,14.0,170.01,closed,C,,,False,0
+PO-24310,2,S015,EmballagePlus,France,Consommables,2026-07-16,2026-08-16,2026-07-19,2026-08-14,20.0,20.0,65.31,closed,C,,,False,0
+PO-24242,1,S008,ElectroSud,Espagne,Électronique,2026-07-17,2026-08-20,2026-07-17,2026-08-17,13.0,13.0,59.51,closed,A,,,False,0
+PO-24277,1,S001,Optique Lumière SAS,France,Optique,2026-07-19,2026-08-19,2026-07-20,2026-08-18,10.0,10.0,13.79,closed,B,,,False,0
+PO-24277,2,S001,Optique Lumière SAS,France,Optique,2026-07-19,2026-08-19,2026-07-20,2026-08-19,7.0,7.0,9.97,closed,B,,,False,0
+PO-24277,3,S001,Optique Lumière SAS,France,Optique,2026-07-19,2026-08-19,2026-07-20,2026-08-18,12.0,12.0,30.06,closed,B,,,False,0
+PO-24027,1,S006,AlpesMétal,France,Mécanique,2026-07-20,2026-08-21,2026-07-23,2026-08-21,125.0,125.0,15.24,closed,B,,,False,0
+PO-24374,1,S011,Fibre Pro,France,Fibres,2026-07-21,2026-08-09,2026-07-26,2026-08-06,8.0,8.0,46.67,closed,C,,,False,0
+PO-24374,2,S011,Fibre Pro,France,Fibres,2026-07-21,2026-08-09,2026-07-26,2026-08-06,42.0,42.0,396.04,closed,C,,,False,0
+PO-24526,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-07-22,2026-08-21,2026-07-25,2026-08-22,49.0,49.0,7.96,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24526,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-07-22,2026-08-21,2026-07-25,2026-08-21,28.0,28.0,23.78,closed,B,,,False,0
+PO-24526,3,S009,Taiwan Optics Co,Taïwan,Optique,2026-07-22,2026-08-21,2026-07-25,2026-08-20,55.0,48.0,93.35,closed,B,,,False,0
+PO-24137,1,S016,Micro Moteurs SA,France,Mécanique,2026-07-23,2026-08-14,2026-07-24,2026-08-14,37.0,37.0,90.58,closed,B,,,False,0
+PO-24301,1,S023,AeroFibre,France,Fibres,2026-07-23,2026-08-16,2026-07-28,2026-08-17,41.0,41.0,27.05,closed,B,Capacité de production,Fournisseur,False,0
+PO-24507,1,S014,Poly Plast,Italie,Consommables,2026-07-23,2026-09-03,2026-07-27,2026-09-02,82.0,82.0,42.23,closed,C,,,False,0
+PO-24544,1,S018,Coatings Expert,France,Traitements optiques,2026-07-23,2026-08-12,2026-07-23,2026-08-12,12.0,12.0,80.41,closed,A,,,False,0
+PO-24544,2,S018,Coatings Expert,France,Traitements optiques,2026-07-23,2026-08-12,2026-07-23,2026-08-09,17.0,17.0,81.96,closed,A,,,False,0
+PO-24544,3,S018,Coatings Expert,France,Traitements optiques,2026-07-23,2026-08-12,2026-07-23,2026-08-10,31.0,31.0,31.52,closed,A,,,False,0
+PO-24520,1,S024,Cobalt Supplies,Belgique,Consommables,2026-07-24,2026-09-13,2026-07-28,2026-09-12,24.0,24.0,5.74,closed,B,,,False,0
+PO-24236,1,S020,Visserie Express,France,Consommables,2026-07-27,2026-08-15,2026-07-30,2026-08-15,21.0,21.0,38.75,closed,B,,,False,0
+PO-24103,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-07-28,2026-09-06,2026-07-29,2026-09-05,7.0,7.0,129.65,closed,C,,,False,0
+PO-24103,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-07-28,2026-09-06,2026-07-29,2026-09-06,55.0,55.0,35.74,closed,C,,,False,0
+PO-24346,1,S008,ElectroSud,Espagne,Électronique,2026-07-28,2026-09-12,2026-07-31,,16.0,,41.18,cancelled,B,,,False,0
+PO-24439,1,S008,ElectroSud,Espagne,Électronique,2026-07-28,2026-09-16,2026-07-31,2026-09-15,3.0,3.0,34.66,closed,B,,,False,0
+PO-24179,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-07-29,2026-09-04,2026-07-30,2026-09-04,16.0,16.0,36.41,closed,A,,,False,0
+PO-24269,1,S020,Visserie Express,France,Consommables,2026-07-29,2026-08-19,2026-08-02,2026-08-17,53.0,53.0,24.97,closed,B,,,False,0
+PO-24467,1,S012,Lyon Câblage,France,Électronique,2026-07-29,2026-08-18,2026-07-29,2026-08-17,128.0,128.0,18.39,closed,C,,,False,0
+PO-24467,2,S012,Lyon Câblage,France,Électronique,2026-07-29,2026-08-18,2026-07-29,2026-08-15,72.0,72.0,21.82,closed,C,,,False,0
+PO-24491,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-07-29,2026-09-11,2026-07-29,2026-09-10,23.0,23.0,26.76,closed,B,,,False,0
+PO-24614,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-07-29,2026-08-26,2026-08-01,2026-08-23,12.0,12.0,15.18,closed,C,,,False,0
+PO-24614,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-07-29,2026-08-26,2026-08-01,2026-08-30,4.0,4.0,21.56,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24098,1,S021,NanoFab Corp,Japon,Composants laser,2026-08-01,2026-09-17,2026-08-02,2026-09-26,35.0,23.0,18.53,closed,B,Retard transport,Transporteur,False,0
+PO-24098,2,S021,NanoFab Corp,Japon,Composants laser,2026-08-01,2026-09-17,2026-08-02,2026-09-22,21.0,21.0,66.58,closed,B,Non renseigné,Fournisseur,False,0
+PO-24378,1,S004,Verre & Précision,France,Optique,2026-08-01,2026-08-19,2026-08-02,2026-08-17,194.0,194.0,20.83,closed,A,,,False,0
+PO-24378,2,S004,Verre & Précision,France,Optique,2026-08-01,2026-08-19,2026-08-02,2026-08-21,72.0,72.0,145.06,closed,A,Capacité de production,Fournisseur,False,0
+PO-24284,1,S004,Verre & Précision,France,Optique,2026-08-02,2026-08-31,2026-08-04,2026-08-30,6.0,6.0,22.72,closed,C,,,False,0
+PO-24284,2,S004,Verre & Précision,France,Optique,2026-08-02,2026-08-31,2026-08-04,2026-08-31,19.0,19.0,92.49,closed,C,,,False,0
+PO-24609,1,S021,NanoFab Corp,Japon,Composants laser,2026-08-02,2026-09-14,2026-08-07,2026-09-15,21.0,21.0,163.94,closed,C,Retard de confirmation,Fournisseur,False,0
+PO-24641,1,S025,Startup Photonix,France,Optique,2026-08-03,2026-09-09,2026-08-03,2026-09-15,10.0,10.0,26.74,closed,B,Capacité de production,Fournisseur,False,0
+PO-24126,1,S004,Verre & Précision,France,Optique,2026-08-04,2026-08-28,2026-08-04,2026-08-28,366.0,366.0,45.39,closed,C,,,False,0
+PO-24126,2,S004,Verre & Précision,France,Optique,2026-08-04,2026-08-28,2026-08-04,2026-08-26,28.0,28.0,31.47,closed,C,,,False,0
+PO-24311,1,S001,Optique Lumière SAS,France,Optique,2026-08-04,2026-08-21,2026-08-05,2026-08-19,102.0,102.0,130.01,closed,C,,,False,0
+PO-24511,1,S011,Fibre Pro,France,Fibres,2026-08-04,2026-08-28,2026-08-04,2026-08-25,78.0,78.0,13.71,closed,C,,,False,0
+PO-24511,2,S011,Fibre Pro,France,Fibres,2026-08-04,2026-08-28,2026-08-04,2026-08-28,15.0,15.0,24.62,closed,C,,,False,0
+PO-24067,1,S018,Coatings Expert,France,Traitements optiques,2026-08-05,2026-08-28,2026-08-06,2026-09-03,27.0,19.0,82.02,closed,B,Capacité de production,Fournisseur,False,0
+PO-24067,2,S018,Coatings Expert,France,Traitements optiques,2026-08-05,2026-08-28,2026-08-06,2026-08-31,19.0,19.0,136.6,closed,B,Retard de confirmation,Fournisseur,False,0
+PO-24207,1,S007,Nordic Components AB,Suède,Électronique,2026-08-08,2026-09-21,2026-08-10,2026-09-18,13.0,13.0,78.3,closed,B,,,False,0
+PO-24207,2,S007,Nordic Components AB,Suède,Électronique,2026-08-08,2026-09-21,2026-08-10,2026-09-19,23.0,23.0,33.45,closed,B,,,False,0
+PO-24205,1,S006,AlpesMétal,France,Mécanique,2026-08-10,2026-09-07,2026-08-15,2026-09-07,96.0,96.0,7.27,closed,B,,,False,0
+PO-24618,1,S011,Fibre Pro,France,Fibres,2026-08-10,2026-08-29,2026-08-14,2026-08-27,13.0,13.0,17.37,closed,A,,,False,0
+PO-24618,2,S011,Fibre Pro,France,Fibres,2026-08-10,2026-08-29,2026-08-14,2026-08-28,4.0,4.0,11.82,closed,A,,,False,0
+PO-24333,1,S007,Nordic Components AB,Suède,Électronique,2026-08-12,2026-09-15,2026-08-16,2026-09-15,18.0,18.0,127.98,closed,C,,,False,0
+PO-24014,1,S016,Micro Moteurs SA,France,Mécanique,2026-08-13,2026-09-11,2026-08-18,2026-09-09,80.0,80.0,47.05,closed,C,,,False,0
+PO-24508,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-08-14,2026-10-07,2026-08-18,2026-10-08,30.0,30.0,40.32,closed,A,Capacité de production,Fournisseur,False,0
+PO-24508,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-08-14,2026-10-07,2026-08-18,2026-10-04,15.0,15.0,74.26,closed,A,,,False,0
+PO-24519,1,S022,Isère Usinage,France,Mécanique,2026-08-17,2026-09-13,2026-08-18,2026-09-16,19.0,19.0,16.53,closed,A,Capacité de production,Fournisseur,False,0
+PO-24373,1,S006,AlpesMétal,France,Mécanique,2026-08-19,2026-09-14,2026-08-21,2026-09-16,50.0,50.0,74.13,closed,B,Capacité de production,Fournisseur,False,0
+PO-24321,1,S020,Visserie Express,France,Consommables,2026-08-20,2026-09-14,2026-08-23,2026-09-13,31.0,31.0,83.48,closed,C,,,False,0
+PO-24435,1,S008,ElectroSud,Espagne,Électronique,2026-08-20,2026-09-22,2026-08-22,2026-09-21,32.0,32.0,27.66,closed,C,,,False,0
+PO-24587,1,S019,QuartzLab,Allemagne,Optique,2026-08-20,2026-10-05,2026-08-23,2026-10-03,4.0,4.0,14.38,closed,B,,,False,0
+PO-24073,1,S024,Cobalt Supplies,Belgique,Consommables,2026-08-23,2026-09-13,2026-08-28,2026-09-15,34.0,34.0,17.57,closed,B,Capacité de production,Fournisseur,False,0
+PO-24243,1,S004,Verre & Précision,France,Optique,2026-08-25,2026-09-12,2026-08-26,2026-09-11,35.0,35.0,31.28,closed,C,,,False,0
+PO-24243,2,S004,Verre & Précision,France,Optique,2026-08-25,2026-09-12,2026-08-26,2026-09-09,21.0,21.0,524.92,closed,C,,,False,0
+PO-24243,3,S004,Verre & Précision,France,Optique,2026-08-25,2026-09-12,2026-08-26,2026-09-10,180.0,180.0,30.18,closed,C,,,False,0
+PO-24341,1,S007,Nordic Components AB,Suède,Électronique,2026-08-26,2026-10-10,2026-08-26,2026-10-08,76.0,76.0,61.1,closed,B,,,False,0
+PO-24392,1,S012,Lyon Câblage,France,Électronique,2026-08-29,2026-09-21,2026-09-01,2026-09-19,46.0,46.0,20.03,closed,C,,,False,0
+PO-24433,1,S021,NanoFab Corp,Japon,Composants laser,2026-08-30,2026-10-05,2026-09-03,2026-10-02,37.0,37.0,21.5,closed,C,,,False,0
+PO-24433,2,S021,NanoFab Corp,Japon,Composants laser,2026-08-30,2026-10-05,2026-09-03,2026-10-03,43.0,43.0,56.7,closed,C,,,False,0
+PO-24481,1,S018,Coatings Expert,France,Traitements optiques,2026-08-30,2026-09-04,2026-08-30,2026-09-05,11.0,11.0,30.31,closed,C,Capacité de production,Fournisseur,False,0
+PO-24481,2,S018,Coatings Expert,France,Traitements optiques,2026-08-30,2026-09-04,2026-08-30,2026-09-07,6.0,6.0,60.6,closed,C,Non renseigné,Fournisseur,False,0
+PO-24235,1,S014,Poly Plast,Italie,Consommables,2026-08-31,2026-10-07,2026-09-03,2026-10-06,11.0,11.0,84.19,closed,C,,,False,0
+PO-24235,2,S014,Poly Plast,Italie,Consommables,2026-08-31,2026-10-07,2026-09-03,2026-10-07,22.0,22.0,110.72,closed,C,,,False,0
+PO-24172,1,S008,ElectroSud,Espagne,Électronique,2026-09-01,2026-10-06,2026-09-02,2026-10-06,16.0,16.0,34.22,closed,B,,,False,0
+PO-24412,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-01,2026-10-12,2026-09-06,2026-10-11,55.0,55.0,36.32,closed,A,,,False,0
+PO-24574,1,S008,ElectroSud,Espagne,Électronique,2026-09-01,2026-10-10,2026-09-06,2026-11-24,25.0,25.0,82.73,closed,C,Capacité de production,Fournisseur,False,0
+PO-24362,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-09-02,2026-10-02,2026-09-07,2026-10-18,22.0,19.0,55.46,closed,A,Rupture matière première,Fournisseur,False,0
+PO-24362,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-09-02,2026-10-02,2026-09-07,2026-10-06,27.0,27.0,49.36,closed,A,Problème qualité (reprise),Fournisseur,False,0
+PO-24219,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-09-03,2026-09-30,2026-09-07,2026-09-30,4.0,4.0,54.9,closed,B,,,False,0
+PO-24009,1,S018,Coatings Expert,France,Traitements optiques,2026-09-06,2026-10-11,2026-09-11,2026-10-12,31.0,31.0,23.84,closed,C,Capacité de production,Fournisseur,False,0
+PO-24009,2,S018,Coatings Expert,France,Traitements optiques,2026-09-06,2026-10-11,2026-09-11,2026-10-14,138.0,138.0,28.69,closed,C,Capacité de production,Fournisseur,False,0
+PO-24009,3,S018,Coatings Expert,France,Traitements optiques,2026-09-06,2026-10-11,2026-09-11,2026-10-15,24.0,24.0,29.06,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24077,1,S008,ElectroSud,Espagne,Électronique,2026-09-08,2026-10-14,2026-09-11,2026-10-11,3.0,3.0,40.7,closed,B,,,False,0
+PO-24266,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-09-08,2026-10-19,2026-09-13,2026-10-22,103.0,103.0,68.5,closed,B,Capacité de production,Fournisseur,False,0
+PO-24035,1,S021,NanoFab Corp,Japon,Composants laser,2026-09-10,2026-10-24,2026-09-12,2026-10-23,49.0,49.0,171.08,closed,A,,,False,0
+PO-24238,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-11,2026-10-20,2026-09-11,2026-10-17,14.0,14.0,52.34,closed,B,,,False,0
+PO-24124,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-09-12,2026-10-19,2026-09-12,2026-10-19,27.0,27.0,39.33,closed,B,,,False,0
+PO-24265,1,S007,Nordic Components AB,Suède,Électronique,2026-09-12,2026-10-26,2026-09-15,2026-10-24,21.0,21.0,91.63,closed,B,,,False,0
+PO-24265,2,S007,Nordic Components AB,Suède,Électronique,2026-09-12,2026-10-26,2026-09-15,2026-10-24,18.0,18.0,8.24,closed,B,,,False,0
+PO-24450,1,S014,Poly Plast,Italie,Consommables,2026-09-12,2026-10-21,2026-09-13,2026-10-22,63.0,63.0,56.47,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24553,1,S023,AeroFibre,France,Fibres,2026-09-12,2026-09-22,2026-09-12,2026-09-20,14.0,14.0,17.23,closed,C,,,False,0
+PO-24107,1,S007,Nordic Components AB,Suède,Électronique,2026-09-13,2026-10-15,2026-09-18,2026-10-15,52.0,52.0,34.67,closed,C,,,False,0
+PO-24566,1,S011,Fibre Pro,France,Fibres,2026-09-13,2026-10-13,2026-09-13,2026-10-10,258.0,258.0,45.75,closed,C,,,False,0
+PO-24195,1,S012,Lyon Câblage,France,Électronique,2026-09-15,2026-10-01,,2026-09-28,20.0,20.0,41.34,closed,B,,,False,0
+PO-24334,1,S014,Poly Plast,Italie,Consommables,2026-09-16,2026-11-02,,2026-10-30,12.0,12.0,19.17,closed,C,,,False,0
+PO-24334,2,S014,Poly Plast,Italie,Consommables,2026-09-16,2026-11-02,2026-09-20,2026-11-03,39.0,39.0,251.64,closed,C,Capacité de production,Fournisseur,False,0
+PO-24334,3,S014,Poly Plast,Italie,Consommables,2026-09-16,2026-11-02,2026-09-20,2026-11-02,65.0,65.0,7.99,closed,C,,,False,0
+PO-24500,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-16,2026-10-25,2026-09-19,2026-10-24,93.0,93.0,106.76,closed,B,,,False,0
+PO-24599,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-09-18,2026-10-19,2026-09-21,2026-10-20,138.0,138.0,112.38,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24143,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-09-20,2026-10-24,2026-09-21,2026-10-22,45.0,45.0,5.15,closed,C,,,False,0
+PO-24143,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-09-20,2026-10-24,2026-09-21,2026-10-22,76.0,76.0,178.66,closed,C,,,False,0
+PO-24525,1,S016,Micro Moteurs SA,France,Mécanique,2026-09-20,2026-10-18,2026-09-24,2026-10-15,42.0,22.0,135.25,closed,C,,,False,0
+PO-24297,1,S020,Visserie Express,France,Consommables,2026-09-21,2026-10-15,2026-09-25,2026-10-13,56.0,28.0,7.32,closed,B,,,False,0
+PO-24297,2,S020,Visserie Express,France,Consommables,2026-09-21,2026-10-15,2026-09-25,2026-10-13,50.0,50.0,17.87,closed,B,,,False,0
+PO-24297,3,S020,Visserie Express,France,Consommables,2026-09-21,2026-10-15,2026-09-25,2026-10-15,3.0,3.0,99.28,closed,B,,,False,0
+PO-24309,1,S006,AlpesMétal,France,Mécanique,2026-09-21,2026-10-23,2026-09-23,2026-10-23,45.0,45.0,69.44,closed,C,,,False,0
+PO-24545,1,S012,Lyon Câblage,France,Électronique,2026-09-21,2026-10-20,2026-09-26,2026-10-20,13.0,13.0,26.71,closed,C,,,False,0
+PO-24545,2,S012,Lyon Câblage,France,Électronique,2026-09-21,2026-10-20,2026-09-26,2026-10-19,18.0,18.0,10.87,closed,C,,,False,0
+PO-24171,1,S011,Fibre Pro,France,Fibres,2026-09-22,2026-10-16,2026-09-23,2026-10-13,13.0,13.0,19.48,closed,B,,,False,0
+PO-24218,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-09-23,2026-11-04,2026-09-26,2026-11-04,31.0,31.0,18.38,closed,B,,,False,0
+PO-24234,1,S011,Fibre Pro,France,Fibres,2026-09-24,2026-10-23,2026-09-29,2026-10-22,12.0,12.0,74.39,closed,C,,,False,0
+PO-24368,1,S016,Micro Moteurs SA,France,Mécanique,2026-09-24,2026-10-18,2026-09-26,2026-10-16,197.0,197.0,95.67,closed,B,,,False,0
+PO-24213,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-09-25,2026-11-20,2026-09-29,2026-11-18,26.0,26.0,15.79,closed,C,,,False,0
+PO-24213,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-09-25,2026-11-20,2026-09-29,2026-11-19,21.0,21.0,11.79,closed,C,,,False,0
+PO-24213,3,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-09-25,2026-11-20,2026-09-29,2026-11-17,130.0,130.0,30.81,closed,C,,,False,0
+PO-24438,1,S001,Optique Lumière SAS,France,Optique,2026-09-27,2026-10-18,2026-09-27,2026-10-17,9.0,9.0,12.38,closed,B,,,False,0
+PO-24148,1,S011,Fibre Pro,France,Fibres,2026-09-28,2026-10-29,2026-09-30,,11.0,,79.24,cancelled,B,,,False,0
+PO-24148,2,S011,Fibre Pro,France,Fibres,2026-09-28,2026-10-29,2026-09-30,2026-11-01,31.0,31.0,74.21,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24148,3,S011,Fibre Pro,France,Fibres,2026-09-28,2026-10-29,2026-09-30,2026-10-28,13.0,10.0,129.72,closed,B,,,False,0
+PO-24388,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-28,2026-11-14,2026-09-28,2026-11-12,87.0,87.0,5.07,closed,C,,,False,0
+PO-24388,2,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-28,2026-11-14,2026-09-28,2026-11-12,101.0,101.0,12.97,closed,C,,,False,0
+PO-24388,3,S002,PhotonTech GmbH,Allemagne,Optique,2026-09-28,2026-11-14,2026-09-28,2026-11-11,70.0,70.0,23.41,closed,C,,,False,0
+PO-24072,1,S014,Poly Plast,Italie,Consommables,2026-09-29,2026-11-07,2026-09-29,2026-11-14,37.0,37.0,61.93,closed,C,Non renseigné,Fournisseur,False,0
+PO-24209,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-09-30,2026-11-17,2026-09-30,2026-11-18,62.0,52.0,27.05,closed,A,Capacité de production,Fournisseur,False,0
+PO-24196,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-10-01,2026-11-26,2026-10-02,2026-11-26,65.0,65.0,391.82,closed,C,,,False,0
+PO-24536,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-01,2026-11-04,,2026-11-01,2.0,2.0,8.61,closed,C,,,False,0
+PO-24536,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-01,2026-11-04,2026-10-06,2026-11-08,16.0,16.0,35.07,closed,C,Non renseigné,Fournisseur,False,0
+PO-24536,3,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-01,2026-11-04,2026-10-06,2026-11-03,8.0,8.0,50.41,closed,C,,,False,0
+PO-24229,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-02,2026-11-17,2026-10-03,2026-11-16,35.0,35.0,79.79,closed,B,,,False,0
+PO-24087,1,S014,Poly Plast,Italie,Consommables,2026-10-03,2026-11-19,2026-10-08,2026-11-19,10.0,10.0,47.84,closed,C,,,False,0
+PO-24391,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-10-03,2026-11-07,2026-10-04,2026-11-04,15.0,15.0,27.43,closed,C,,,False,0
+PO-24602,1,S015,EmballagePlus,France,Consommables,2026-10-03,2026-10-21,2026-10-07,2026-10-29,55.0,55.0,8.93,closed,C,Retard transport,Fournisseur,False,0
+PO-24602,2,S015,EmballagePlus,France,Consommables,2026-10-03,2026-10-21,2026-10-07,2026-10-20,8.0,8.0,7.57,closed,C,,,False,0
+PO-24628,1,S011,Fibre Pro,France,Fibres,2026-10-03,2026-10-25,2026-10-04,2026-10-26,94.0,94.0,25.6,closed,C,Non renseigné,Fournisseur,False,0
+PO-24147,1,S016,Micro Moteurs SA,France,Mécanique,2026-10-06,2026-10-23,2026-10-07,2026-10-23,24.0,24.0,30.56,closed,C,,,False,0
+PO-24151,1,S012,Lyon Câblage,France,Électronique,2026-10-06,2026-10-16,2026-10-06,2026-10-14,238.0,238.0,55.25,closed,C,,,False,0
+PO-24201,1,S001,Optique Lumière SAS,France,Optique,2026-10-06,2026-10-26,2026-10-06,2026-10-25,15.0,15.0,14.03,closed,C,,,False,0
+PO-24246,1,S024,Cobalt Supplies,Belgique,Consommables,2026-10-06,2026-11-06,2026-10-09,2026-11-03,88.0,88.0,16.87,closed,A,,,False,0
+PO-24427,1,S011,Fibre Pro,France,Fibres,2026-10-06,2026-11-06,2026-10-08,2026-11-04,29.0,29.0,11.09,closed,C,,,False,0
+PO-24465,1,S016,Micro Moteurs SA,France,Mécanique,2026-10-06,2026-11-08,2026-10-08,2026-11-06,8.0,8.0,14.4,closed,C,,,False,0
+PO-24465,2,S016,Micro Moteurs SA,France,Mécanique,2026-10-06,2026-11-08,2026-10-08,2026-11-06,59.0,59.0,31.58,closed,C,,,False,0
+PO-24440,1,S011,Fibre Pro,France,Fibres,2026-10-07,2026-11-10,2026-10-08,2026-11-09,24.0,24.0,35.28,closed,A,,,False,0
+PO-24474,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-10-08,2026-11-03,2026-10-09,2026-10-31,28.0,28.0,12.41,closed,B,,,False,0
+PO-24214,1,S006,AlpesMétal,France,Mécanique,2026-10-09,2026-11-09,2026-10-12,2026-11-11,46.0,46.0,43.74,closed,C,Capacité de production,Fournisseur,False,0
+PO-24214,2,S006,AlpesMétal,France,Mécanique,2026-10-09,2026-11-09,2026-10-12,2026-11-20,34.0,34.0,28.93,closed,C,Rupture matière première,Fournisseur,False,0
+PO-24422,1,S001,Optique Lumière SAS,France,Optique,2026-10-09,2026-11-09,2026-10-10,2026-11-08,9.0,5.0,8.6,closed,A,,,False,0
+PO-24419,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-10-10,2026-11-28,2026-10-14,2026-11-28,3.0,3.0,166.44,closed,B,,,False,0
+PO-24419,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-10-10,2026-11-28,2026-10-14,2026-12-01,41.0,41.0,135.46,closed,B,Rupture matière première,Fournisseur,False,0
+PO-24530,1,S020,Visserie Express,France,Consommables,2026-10-10,2026-10-22,2026-10-12,2026-10-19,6.0,6.0,52.04,closed,B,,,False,0
+PO-24530,2,S020,Visserie Express,France,Consommables,2026-10-10,2026-10-22,2026-10-12,2026-10-19,54.0,54.0,9.6,closed,B,,,False,0
+PO-24530,3,S020,Visserie Express,France,Consommables,2026-10-10,2026-10-22,2026-10-12,2026-10-19,42.0,42.0,27.87,closed,B,,,False,0
+PO-24060,1,S006,AlpesMétal,France,Mécanique,2026-10-12,2026-11-03,2026-10-16,2026-11-02,46.0,46.0,43.46,closed,B,,,False,0
+PO-24523,1,S021,NanoFab Corp,Japon,Composants laser,2026-10-12,2026-11-18,2026-10-13,2026-11-15,38.0,38.0,123.01,closed,B,,,False,0
+PO-24048,1,S005,MécaUsinage Rhône,France,Mécanique,2026-10-15,2026-10-23,2026-10-20,2026-10-21,4.0,4.0,33.9,closed,B,,,False,0
+PO-24048,2,S005,MécaUsinage Rhône,France,Mécanique,2026-10-15,2026-10-23,2026-10-20,2026-10-22,8.0,8.0,24.44,closed,B,,,False,0
+PO-24048,3,S005,MécaUsinage Rhône,France,Mécanique,2026-10-15,2026-10-23,2026-10-20,2026-10-23,18.0,18.0,152.03,closed,B,,,False,0
+PO-24002,1,S016,Micro Moteurs SA,France,Mécanique,2026-10-17,2026-11-04,2026-10-21,2026-11-05,45.0,45.0,81.71,closed,B,Problème qualité (reprise),Fournisseur,False,0
+PO-24002,2,S016,Micro Moteurs SA,France,Mécanique,2026-10-17,2026-11-04,2026-10-21,2026-11-04,42.0,42.0,19.45,closed,B,,,False,0
+PO-24002,3,S016,Micro Moteurs SA,France,Mécanique,2026-10-17,2026-10-14,2026-10-21,2026-11-02,26.0,26.0,41.73,closed,B,,,False,0
+PO-24167,1,S006,AlpesMétal,France,Mécanique,2026-10-17,2026-11-07,2026-10-17,,14.0,,33.31,cancelled,B,,,False,0
+PO-24063,1,S018,Coatings Expert,France,Traitements optiques,2026-10-18,2026-11-23,2026-10-21,2026-11-22,37.0,37.0,36.4,closed,B,,,False,0
+PO-24198,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-10-19,2026-12-02,,,13.0,,26.87,open,C,,,False,0
+PO-24198,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-10-19,2026-12-02,2026-10-19,,17.0,,61.03,open,C,,,False,0
+PO-24652,1,S005,MécaUsinage Rhône,France,Mécanique,2026-10-19,2026-11-09,2026-10-24,,115.0,,42.32,open,C,,,False,1
+PO-24662,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-10-20,2026-11-15,2026-10-24,,164.0,,9.41,open,B,,,False,3
+PO-24674,1,S014,Poly Plast,Italie,Consommables,2026-10-20,2026-11-27,,,40.0,,19.69,open,B,,,False,0
+PO-24674,2,S014,Poly Plast,Italie,Consommables,2026-10-20,2026-11-27,,,8.0,,25.09,open,B,,,False,2
+PO-24689,1,S023,AeroFibre,France,Fibres,2026-10-20,2026-11-21,2026-10-20,,8.0,,10.43,open,C,,,False,2
+PO-24689,2,S023,AeroFibre,France,Fibres,2026-10-20,2026-11-21,,,30.0,,8.55,open,C,,,False,3
+PO-24689,3,S023,AeroFibre,France,Fibres,2026-10-20,2026-11-21,,,59.0,,113.64,open,C,,,False,2
+PO-24669,1,S011,Fibre Pro,France,Fibres,2026-10-21,2026-11-19,2026-10-26,,37.0,,41.45,open,B,,,False,1
+PO-24658,1,S007,Nordic Components AB,Suède,Électronique,2026-10-23,2026-12-10,,,16.0,,14.76,cancelled,C,,,False,0
+PO-24661,1,S008,ElectroSud,Espagne,Électronique,2026-10-23,2026-11-28,2026-10-26,,60.0,,19.26,open,B,,,False,2
+PO-24208,1,S006,AlpesMétal,France,Mécanique,2026-10-24,2026-11-05,2026-10-24,2026-11-06,117.0,117.0,28.52,closed,B,Non renseigné,Fournisseur,False,0
+PO-24208,2,S006,AlpesMétal,France,Mécanique,2026-10-24,2026-11-05,2026-10-24,2026-11-24,11.0,11.0,38.15,closed,B,Retard transport,Transporteur,False,0
+PO-24340,1,S011,Fibre Pro,France,Fibres,2026-10-24,2026-11-19,2026-10-25,2026-11-17,4.0,4.0,21.44,closed,A,,,False,0
+PO-24499,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-10-24,2026-12-04,2026-10-28,,23.0,,50.65,open,C,,,False,0
+PO-24582,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-24,2026-12-08,2026-10-24,,4.0,,31.16,open,B,,,False,0
+PO-24656,1,S006,AlpesMétal,France,Mécanique,2026-10-25,2026-12-02,2026-10-27,,6.0,,26.41,open,C,,,False,0
+PO-24656,2,S006,AlpesMétal,France,Mécanique,2026-10-25,2026-12-02,2026-10-27,,27.0,,10.76,open,C,,,False,0
+PO-24656,3,S006,AlpesMétal,France,Mécanique,2026-10-25,2026-12-02,2026-10-27,,62.0,,29.88,open,C,,,False,0
+PO-24206,1,S019,QuartzLab,Allemagne,Optique,2026-10-26,2026-12-03,2026-10-28,,77.0,,33.61,open,C,,,False,0
+PO-24206,2,S019,QuartzLab,Allemagne,Optique,2026-10-26,2026-12-03,2026-10-28,2026-11-30,19.0,19.0,12.55,closed,C,,,False,0
+PO-24206,3,S019,QuartzLab,Allemagne,Optique,2026-10-26,2026-12-03,2026-10-28,,67.0,,78.53,open,C,,,False,0
+PO-24521,1,S004,Verre & Précision,France,Optique,2026-10-26,2026-11-14,2026-10-29,2026-11-14,101.0,101.0,34.34,closed,C,,,False,0
+PO-24657,1,S006,AlpesMétal,France,Mécanique,2026-10-26,2026-11-26,,,12.0,,34.57,cancelled,C,,,False,0
+PO-24657,2,S006,AlpesMétal,France,Mécanique,2026-10-26,2026-11-26,2026-10-28,2026-11-28,19.0,7.0,30.72,open,C,,,True,1
+PO-24184,1,S023,AeroFibre,France,Fibres,2026-10-28,2026-11-16,2026-10-28,2026-11-17,63.0,63.0,17.68,closed,C,Problème qualité (reprise),Fournisseur,False,0
+PO-24184,2,S023,AeroFibre,France,Fibres,2026-10-28,2026-11-16,2026-10-28,2026-11-15,15.0,15.0,61.86,closed,C,,,False,0
+PO-24463,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-28,2026-12-07,2026-10-31,,29.0,,117.91,open,B,,,False,0
+PO-24463,2,S017,Sensor Valley,Pays-Bas,Électronique,2026-10-28,2026-12-07,2026-10-31,,33.0,,51.53,open,B,,,False,0
+PO-24659,1,S008,ElectroSud,Espagne,Électronique,2026-10-28,2026-11-28,2026-10-28,,5.0,,134.9,cancelled,C,,,False,0
+PO-24659,2,S008,ElectroSud,Espagne,Électronique,2026-10-28,2026-11-28,,,20.0,,48.07,open,C,,,False,1
+PO-24659,3,S008,ElectroSud,Espagne,Électronique,2026-10-28,2026-11-28,,,6.0,,34.81,open,C,,,False,1
+PO-24666,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-10-28,2026-11-28,,,72.0,,30.22,open,C,,,False,4
+PO-24666,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-10-28,2026-11-28,,,11.0,,36.46,open,C,,,False,3
+PO-24694,1,S025,Startup Photonix,France,Optique,2026-10-29,2026-11-19,2026-10-30,,33.0,,11.77,open,C,,,True,2
+PO-24059,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-10-30,2026-12-05,2026-11-01,,25.0,,43.47,open,B,,,False,0
+PO-24649,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-10-30,2026-12-20,2026-11-04,,14.0,,102.37,open,C,,,False,0
+PO-24295,1,S018,Coatings Expert,France,Traitements optiques,2026-10-31,2026-11-22,2026-10-31,2026-11-21,18.0,18.0,18.97,closed,C,,,False,0
+PO-24685,1,S019,QuartzLab,Allemagne,Optique,2026-10-31,2026-12-02,,,13.0,,10.81,open,A,,,False,0
+PO-24685,2,S019,QuartzLab,Allemagne,Optique,2026-10-31,2026-12-02,2026-11-04,,8.0,,50.57,open,A,,,False,0
+PO-24685,3,S019,QuartzLab,Allemagne,Optique,2026-10-31,2026-12-02,2026-11-04,,34.0,,8.32,open,A,,,False,0
+PO-24145,1,S023,AeroFibre,France,Fibres,2026-11-01,2026-12-03,2026-11-05,2026-12-01,4.0,4.0,7.15,closed,C,,,False,0
+PO-24642,1,S025,Startup Photonix,France,Optique,2026-11-01,2026-11-26,2026-11-02,,73.0,,20.52,open,B,,,False,1
+PO-24664,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-01,2026-12-13,2026-11-01,,10.0,,25.19,open,B,,,False,0
+PO-24684,1,S019,QuartzLab,Allemagne,Optique,2026-11-01,2026-11-28,2026-11-04,,30.0,,13.58,open,C,,,False,1
+PO-24654,1,S005,MécaUsinage Rhône,France,Mécanique,2026-11-02,2026-12-01,2026-11-07,,56.0,,54.51,open,C,,,False,0
+PO-24679,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-11-02,2026-12-09,,,55.0,,140.97,open,B,,,False,0
+PO-24692,1,S024,Cobalt Supplies,Belgique,Consommables,2026-11-02,2026-12-14,,,276.0,,29.59,open,C,,,False,0
+PO-24692,2,S024,Cobalt Supplies,Belgique,Consommables,2026-11-02,2026-12-14,2026-11-02,,4.0,,22.87,open,C,,,False,0
+PO-24692,3,S024,Cobalt Supplies,Belgique,Consommables,2026-11-02,2026-12-14,2026-11-02,,115.0,,33.18,open,C,,,False,0
+PO-24516,1,S007,Nordic Components AB,Suède,Électronique,2026-11-03,2026-12-11,2026-11-04,,16.0,,63.38,open,B,,,False,0
+PO-24570,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-03,2026-11-17,2026-11-07,2026-11-15,48.0,48.0,61.83,closed,A,,,False,0
+PO-24570,2,S016,Micro Moteurs SA,France,Mécanique,2026-11-03,2026-11-17,2026-11-07,2026-11-16,33.0,20.0,21.28,closed,A,,,False,0
+PO-24040,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-11-04,2026-12-22,,,10.0,,51.77,open,B,,,False,0
+PO-24613,1,S019,QuartzLab,Allemagne,Optique,2026-11-04,2026-12-14,2026-11-05,,37.0,,32.19,open,B,,,False,0
+PO-24613,2,S019,QuartzLab,Allemagne,Optique,2026-11-04,2026-12-14,2026-11-05,,21.0,,64.39,open,B,,,False,0
+PO-24644,1,S001,Optique Lumière SAS,France,Optique,2026-11-04,2026-11-24,,,178.0,,6.99,open,A,,,False,0
+PO-24646,1,S002,PhotonTech GmbH,Allemagne,Optique,2026-11-04,2026-11-27,2026-11-07,,46.0,,29.72,open,C,,,False,1
+PO-24670,1,S012,Lyon Câblage,France,Électronique,2026-11-04,2026-12-01,2026-11-09,,15.0,,63.46,open,B,,,False,0
+PO-24677,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-04,2026-12-04,,,18.0,,146.18,open,C,,,False,0
+PO-24677,2,S016,Micro Moteurs SA,France,Mécanique,2026-11-04,2026-12-04,2026-11-08,,22.0,,11.53,open,C,,,False,0
+PO-24663,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-06,2026-12-11,2026-11-10,,63.0,,47.7,open,C,,,False,0
+PO-24663,2,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-06,2026-12-11,2026-11-10,,264.0,,7.84,open,C,,,False,0
+PO-24663,3,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-06,2026-12-11,2026-11-10,,5.0,,67.49,cancelled,C,,,False,0
+PO-24037,1,S023,AeroFibre,France,Fibres,2026-11-07,2026-12-01,2026-11-11,2026-11-29,4.0,4.0,9.09,closed,B,,,False,0
+PO-24409,1,S024,Cobalt Supplies,Belgique,Consommables,2026-11-07,2026-12-13,2026-11-07,,28.0,,8.46,open,B,,,False,0
+PO-24078,1,S008,ElectroSud,Espagne,Électronique,2026-11-08,2026-12-24,2026-11-09,,2.0,,14.92,open,C,,,False,0
+PO-24668,1,S011,Fibre Pro,France,Fibres,2026-11-09,2026-12-04,2026-11-13,,5.0,,7.95,open,C,,,False,0
+PO-24681,1,S018,Coatings Expert,France,Traitements optiques,2026-11-09,2026-12-02,2026-11-10,,124.0,,13.74,open,C,,,False,0
+PO-24672,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-11-10,2026-12-26,2026-11-14,,11.0,,78.88,open,C,,,False,0
+PO-24680,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-11-10,2026-12-04,2026-11-15,,14.0,,41.66,open,B,,,False,0
+PO-24305,1,S007,Nordic Components AB,Suède,Électronique,2026-11-11,2027-01-02,2026-11-16,,29.0,,16.05,open,B,,,False,0
+PO-24653,1,S005,MécaUsinage Rhône,France,Mécanique,2026-11-11,2026-12-02,,,17.0,,31.44,open,C,,,False,0
+PO-24075,1,S008,ElectroSud,Espagne,Électronique,2026-11-12,2026-12-18,2026-11-14,,67.0,,35.8,open,A,,,False,0
+PO-24204,1,S011,Fibre Pro,France,Fibres,2026-11-12,2026-12-22,2026-11-17,,26.0,,34.85,cancelled,C,,,False,0
+PO-24204,2,S011,Fibre Pro,France,Fibres,2026-11-12,2026-12-22,2026-11-17,,5.0,,58.17,open,C,,,False,0
+PO-24326,1,S020,Visserie Express,France,Consommables,2026-11-12,2026-12-01,,,19.0,,5.03,open,B,,,False,0
+PO-24473,1,S022,Isère Usinage,France,Mécanique,2026-11-12,2026-12-02,,,15.0,,169.42,open,C,,,False,0
+PO-24667,1,S011,Fibre Pro,France,Fibres,2026-11-12,2026-12-06,2026-11-12,,41.0,,29.9,open,B,,,False,0
+PO-24667,2,S011,Fibre Pro,France,Fibres,2026-11-12,2026-12-06,,,14.0,,174.59,open,B,,,False,0
+PO-24687,1,S021,NanoFab Corp,Japon,Composants laser,2026-11-12,2026-12-21,2026-11-15,,113.0,,13.1,open,B,,,False,0
+PO-24690,1,S023,AeroFibre,France,Fibres,2026-11-12,2026-12-15,2026-11-17,,11.0,,26.86,open,C,,,False,0
+PO-24086,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-13,2026-12-21,2026-11-13,,33.0,,212.86,open,B,,,False,0
+PO-24303,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-13,2026-12-11,2026-11-14,,18.0,,30.99,open,B,,,False,0
+PO-24475,1,S020,Visserie Express,France,Consommables,2026-11-13,2026-12-04,,,45.0,,70.52,open,B,,,False,0
+PO-24524,1,S001,Optique Lumière SAS,France,Optique,2026-11-13,2026-12-17,2026-11-18,,39.0,,25.04,open,C,,,False,0
+PO-24675,1,S015,EmballagePlus,France,Consommables,2026-11-13,2026-11-30,2026-11-13,,38.0,,8.85,open,B,,,False,1
+PO-24673,1,S014,Poly Plast,Italie,Consommables,2026-11-15,2026-12-16,2026-11-19,,11.0,,108.88,open,C,,,False,0
+PO-24678,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-15,2026-12-16,2026-11-16,,4.0,,58.71,open,C,,,False,0
+PO-24678,2,S016,Micro Moteurs SA,France,Mécanique,2026-11-15,2026-12-16,2026-11-16,,7.0,,10.64,open,C,,,False,0
+PO-24678,3,S016,Micro Moteurs SA,France,Mécanique,2026-11-15,2026-12-16,2026-11-16,,29.0,,31.26,open,C,,,False,0
+PO-24093,1,S020,Visserie Express,France,Consommables,2026-11-16,2026-12-04,2026-11-17,,8.0,,15.61,open,A,,,False,0
+PO-24093,2,S020,Visserie Express,France,Consommables,2026-11-16,2026-12-04,2026-11-17,,6.0,,12.06,open,A,,,False,0
+PO-24093,3,S020,Visserie Express,France,Consommables,2026-11-16,2026-12-04,2026-11-17,,2.0,,70.4,open,A,,,False,0
+PO-24313,1,S008,ElectroSud,Espagne,Électronique,2026-11-16,2026-12-20,2026-11-17,,28.0,,22.72,open,A,,,False,0
+PO-24313,2,S008,ElectroSud,Espagne,Électronique,2026-11-16,2026-12-20,2026-11-17,,62.0,,136.54,open,A,,,False,0
+PO-24451,1,S005,MécaUsinage Rhône,France,Mécanique,2026-11-16,2026-12-07,2026-11-18,,7.0,,32.75,open,C,,,False,0
+PO-24451,2,S005,MécaUsinage Rhône,France,Mécanique,2026-11-16,2026-12-07,,,52.0,,28.97,open,C,,,False,0
+PO-24650,1,S004,Verre & Précision,France,Optique,2026-11-16,2026-12-13,2026-11-19,,64.0,,40.07,open,C,,,False,0
+PO-24660,1,S008,ElectroSud,Espagne,Électronique,2026-11-16,2026-12-29,,,18.0,,27.66,open,B,,,False,0
+PO-24688,1,S022,Isère Usinage,France,Mécanique,2026-11-16,2026-12-14,2026-11-20,,49.0,,30.55,open,B,,,False,0
+PO-24325,1,S011,Fibre Pro,France,Fibres,2026-11-18,2026-12-09,2026-11-21,,39.0,,24.31,open,C,,,False,0
+PO-24645,1,S001,Optique Lumière SAS,France,Optique,2026-11-18,2026-12-22,2026-11-21,,13.0,,118.64,open,B,,,False,0
+PO-24645,2,S001,Optique Lumière SAS,France,Optique,2026-11-18,2026-12-22,2026-11-21,,58.0,,27.36,open,B,,,False,0
+PO-24651,1,S004,Verre & Précision,France,Optique,2026-11-18,2026-12-14,2026-11-19,,6.0,,46.71,open,B,,,False,0
+PO-24013,1,S008,ElectroSud,Espagne,Électronique,2026-11-19,2026-12-31,,,22.0,,176.71,open,C,,,False,0
+PO-24013,2,S008,ElectroSud,Espagne,Électronique,2026-11-19,2026-12-31,,,62.0,,47.63,open,C,,,False,0
+PO-24013,3,S008,ElectroSud,Espagne,Électronique,2026-11-19,2026-12-31,2026-11-22,,2.0,,27.4,open,C,,,False,0
+PO-24648,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-19,2027-01-01,,,65.0,,16.67,open,B,,,False,0
+PO-24676,1,S015,EmballagePlus,France,Consommables,2026-11-19,2026-12-21,,,7.0,,11.96,open,C,,,False,0
+PO-24682,1,S018,Coatings Expert,France,Traitements optiques,2026-11-19,2026-12-09,,,166.0,,7.15,open,C,,,False,0
+PO-24058,1,S015,EmballagePlus,France,Consommables,2026-11-20,2026-12-17,2026-11-25,,18.0,,22.51,open,B,,,False,0
+PO-24220,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-20,2026-12-21,2026-11-20,,20.0,,22.26,open,B,,,False,0
+PO-24220,2,S016,Micro Moteurs SA,France,Mécanique,2026-11-20,2026-12-21,2026-11-20,,44.0,,31.44,open,B,,,False,0
+PO-24240,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-20,2026-12-21,2026-11-23,,26.0,,17.95,open,C,,,False,0
+PO-24372,1,S014,Poly Plast,Italie,Consommables,2026-11-20,2026-12-28,2026-11-21,,19.0,,28.88,open,C,,,False,0
+PO-24647,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-20,2027-01-03,,,188.0,,27.47,open,A,,,False,0
+PO-24665,1,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-11-20,2027-01-03,2026-11-23,,27.0,,10.16,open,B,,,False,0
+PO-24665,2,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-11-20,2027-01-03,2026-11-23,,3.0,,20.11,open,B,,,False,0
+PO-24665,3,S010,Cryo Systems Inc,États-Unis,Composants laser,2026-11-20,2027-01-03,2026-11-23,,11.0,,72.28,open,B,,,False,0
+PO-24028,1,S018,Coatings Expert,France,Traitements optiques,2026-11-22,2026-12-14,2026-11-23,,16.0,,47.55,open,B,,,False,0
+PO-24363,1,S006,AlpesMétal,France,Mécanique,2026-11-22,2026-12-17,,,192.0,,16.19,open,A,,,False,0
+PO-24161,1,S018,Coatings Expert,France,Traitements optiques,2026-11-23,2026-12-18,2026-11-23,,29.0,,76.06,open,C,,,False,0
+PO-24502,1,S016,Micro Moteurs SA,France,Mécanique,2026-11-23,2026-12-23,2026-11-23,,11.0,,13.01,open,C,,,False,0
+PO-24655,1,S006,AlpesMétal,France,Mécanique,2026-11-23,2026-12-19,2026-11-24,,10.0,,46.86,open,B,,,False,0
+PO-24686,1,S020,Visserie Express,France,Consommables,2026-11-23,2026-12-17,2026-11-24,,13.0,,26.12,open,C,,,False,0
+PO-24691,1,S023,AeroFibre,France,Fibres,2026-11-23,2026-12-03,2026-11-23,,19.0,,26.98,open,A,,,False,0
+PO-24261,1,S006,AlpesMétal,France,Mécanique,2026-11-24,2026-12-17,,,6.0,,31.74,open,B,,,False,0
+PO-24261,2,S006,AlpesMétal,France,Mécanique,2026-11-24,2026-12-17,2026-11-27,,34.0,,5.89,open,B,,,False,0
+PO-24693,1,S024,Cobalt Supplies,Belgique,Consommables,2026-11-24,2027-01-04,,,14.0,,10.99,open,B,,,False,0
+PO-24693,2,S024,Cobalt Supplies,Belgique,Consommables,2026-11-24,2027-01-04,,,34.0,,46.52,open,B,,,False,0
+PO-24549,1,S006,AlpesMétal,France,Mécanique,2026-11-25,2026-12-25,2026-11-26,,10.0,,12.08,open,C,,,False,0
+PO-24683,1,S018,Coatings Expert,France,Traitements optiques,2026-11-25,2026-12-15,2026-11-29,,19.0,,20.62,open,C,,,False,0
+PO-24181,1,S006,AlpesMétal,France,Mécanique,2026-11-26,2026-12-28,2026-11-27,,102.0,,73.46,open,B,,,False,0
+PO-24594,1,S009,Taiwan Optics Co,Taïwan,Optique,2026-11-26,2026-12-23,,,5.0,,61.3,open,B,,,False,0
+PO-24193,1,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-27,2027-01-10,,,51.0,,68.53,open,C,,,False,0
+PO-24193,2,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-27,2027-01-10,,,6.0,,66.55,open,C,,,False,0
+PO-24193,3,S003,Laser Parts Ltd,Royaume-Uni,Composants laser,2026-11-27,2027-01-10,2026-12-01,,18.0,,36.09,open,C,,,False,0
+PO-24318,1,S017,Sensor Valley,Pays-Bas,Électronique,2026-11-27,2027-01-21,2026-12-02,,151.0,,33.26,open,C,,,False,0
+PO-24600,1,S012,Lyon Câblage,France,Électronique,2026-11-27,2026-12-07,,,7.0,,29.8,open,A,,,False,0
+PO-24621,1,S011,Fibre Pro,France,Fibres,2026-11-27,2027-01-04,2026-11-30,,76.0,,100.28,open,C,,,False,0
+PO-24643,1,S001,Optique Lumière SAS,France,Optique,2026-11-27,2026-12-24,2026-12-02,,141.0,,52.16,open,C,,,False,0
+PO-24643,2,S001,Optique Lumière SAS,France,Optique,2026-11-27,2026-12-24,,,9.0,,137.04,open,C,,,False,0
+PO-24671,1,S013,Swiss Motion AG,Suisse,Mécanique,2026-11-27,2027-01-12,2026-11-27,,51.0,,42.36,open,B,,,False,0
+PO-24695,1,S025,Startup Photonix,France,Optique,2026-11-27,2026-12-10,2026-11-27,,11.0,,10.36,open,B,,,False,0
